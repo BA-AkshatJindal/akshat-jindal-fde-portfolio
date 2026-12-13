@@ -7,98 +7,109 @@
   <meta name="description" content="Akshat Jindal — Forward Deployed Engineer combining Business Analysis, Product Management, and LLM-first production software delivery." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
-  <!-- Sticky Topbar -->
+  <!-- Sticky Navigation -->
   <header class="topbar">
     <div class="shell topbar-inner">
       <a href="#top" class="brand">
-        <span class="brand-badge">AJ</span>
-        <span class="brand-text">AKSHAT JINDAL</span>
+        <span class="brand-mark">AJ</span>
+        <span class="brand-meta">
+          <strong>Akshat Jindal</strong>
+          <small>Forward Deployed Engineer</small>
+        </span>
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#who-i-am">WHO I AM</a>
-        <a href="#what-i-bring">HOW I DELIVER</a>
-        <a href="#work-projects">WORK PROJECTS</a>
-        <a href="#personal-projects">PERSONAL R&amp;D</a>
-        <a href="#career">CAREER &amp; DEGREES</a>
+        <a href="#who-i-am">Who I Am</a>
+        <a href="#how-i-deliver">How I Deliver</a>
+        <a href="#work-projects">Work Projects</a>
+        <a href="#personal-projects">Personal R&amp;D</a>
+        <a href="#career">Career &amp; Degrees</a>
       </nav>
 
       <div class="topbar-actions">
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch theme" title="Toggle Light / Dark">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light / Dark Mode">
           <span id="themeIcon">&#9790;</span>
         </button>
-        <a href="#contact" class="btn btn-gold btn-sm">HIRE ME</a>
-        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu">&#9776;</button>
+        <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          Resume PDF
+        </a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menu">&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- BAND 1: Hero & Who I Am (Graph-Paper Parchment) -->
-    <section class="band band-parchment hero-band" id="who-i-am">
+    <!-- BAND 1: Hero & Who I Am -->
+    <section class="band band-alabaster hero-band" id="who-i-am">
       <div class="shell hero-grid">
         <div class="hero-left reveal">
-          <div class="status-row">
-            <span class="badge-chip badge-cobalt"><span class="dot-live"></span> OPEN GLOBALLY &bull; FDE / TECHNICAL PM</span>
-            <span class="badge-chip badge-ivory">2.5+ YRS EXPERIENCE</span>
+          <div class="status-pill">
+            <span class="live-dot"></span>
+            Open Globally &bull; Forward Deployed Engineer &bull; Technical PM &amp; LLM Builder
           </div>
 
-          <h1 class="hero-name">Akshat Jindal</h1>
-          <p class="hero-subtitle">Forward Deployed Engineer &middot; AI-First &amp; LLM-First Builder</p>
+          <h1 class="hero-title">
+            Akshat Jindal
+          </h1>
+          <p class="hero-tagline">
+            I speak <span class="serif-italic">business P&amp;L</span> with leadership, and ship <span class="accent-text">LLM systems</span> into production.
+          </p>
 
-          <!-- Who I Am Box (Directly inspired by his CV) -->
-          <div class="who-box">
-            <div class="who-label">WHO I AM</div>
+          <!-- Who I Am Card -->
+          <div class="who-card">
+            <div class="mono-kicker">WHO I AM</div>
             <p>
               Most people either understand business P&amp;L or write code. <strong>I bridge both.</strong> Coming from a formal business &amp; IT management background (<strong>BBA, B.Com Hons, MBA IT-AI, DBA candidate</strong>) rather than a traditional B.Tech track, I use <strong>OpenAI, Claude Code, and Gemini</strong> to turn messy client problems directly into tested <strong>Python, .NET, React.js, Rust, and Playwright</strong> software.
             </p>
           </div>
 
-          <div class="hero-cta-row">
-            <a href="#work-projects" class="btn btn-gold">VIEW PROJECTS</a>
-            <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-cobalt">
-              RESUME &darr;
+          <div class="hero-actions">
+            <a href="#work-projects" class="btn btn-primary">Explore Work Projects</a>
+            <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+              Download CV (PDF)
             </a>
-            <a href="assets/Akshat_Jindal_Universal_Cover_Letter.pdf" target="_blank" rel="noopener" class="btn btn-ivory">
-              COVER LETTER &darr;
+            <a href="assets/Akshat_Jindal_Universal_Cover_Letter.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              Cover Letter
             </a>
           </div>
 
           <div class="micro-links">
-            <a href="https://github.com/BA-AkshatJindal" target="_blank" rel="noopener">GITHUB</a>
-            <a href="https://www.linkedin.com/in/baakshatjindal/" target="_blank" rel="noopener">LINKEDIN</a>
-            <button type="button" id="copyEmailTop" class="link-btn">COPY EMAIL</button>
+            <a href="https://github.com/BA-AkshatJindal" target="_blank" rel="noopener">GitHub &nearr;</a>
+            <a href="https://www.linkedin.com/in/baakshatjindal/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+            <button type="button" id="copyEmailTop" class="link-btn">Copy Email</button>
           </div>
         </div>
 
-        <!-- Header Visual Illustration + Impact Strip -->
+        <!-- Header Visual Showcase -->
         <div class="hero-right reveal" style="--delay: 120ms">
-          <div class="illustration-frame">
-            <div class="frame-topbar">
-              <span class="frame-dots"><i></i><i></i><i></i></span>
-              <span class="frame-title">BUSINESS &rarr; LLM ENGINE &rarr; PRODUCTION</span>
+          <div class="visual-showcase">
+            <div class="visual-top">
+              <span class="mono-kicker">FROM DISCOVERY TO SHIPPED CODE</span>
+              <span class="visual-badge">2.5+ Yrs Delivery</span>
             </div>
-            <img src="assets/hero_illustration.jpg" alt="Architectural visual showing business analytics flowing through an AI reasoning core into production software" class="hero-art" />
-            <div class="hero-stats-strip">
-              <div class="h-stat">
+            <div class="visual-img-wrap">
+              <img src="assets/hero_illustration.jpg" alt="Editorial illustration connecting business analytics, an AI reasoning core, and production software" class="hero-art" />
+            </div>
+            <div class="kpi-strip">
+              <div class="kpi-cell">
                 <strong>~30%</strong>
-                <span>Triage Cut</span>
+                <span>Manual triage cut</span>
               </div>
-              <div class="h-stat">
+              <div class="kpi-cell">
                 <strong>~20%</strong>
-                <span>Faster Releases</span>
+                <span>Faster releases</span>
               </div>
-              <div class="h-stat">
+              <div class="kpi-cell">
                 <strong>100%</strong>
-                <span>SOP &amp; QR Accuracy</span>
+                <span>SOP &amp; QR accuracy</span>
               </div>
-              <div class="h-stat">
+              <div class="kpi-cell">
                 <strong>$0/mo</strong>
-                <span>Agent Stack</span>
+                <span>Agent ops stack</span>
               </div>
             </div>
           </div>
@@ -106,91 +117,71 @@
       </div>
     </section>
 
-    <!-- BAND 2: What I Bring / How I Deliver (Deep Forest Emerald Band) -->
-    <section class="band band-emerald" id="what-i-bring">
+    <!-- BAND 2: How I Deliver (Deep Navy Slate Pipeline Band) -->
+    <section class="band band-navy" id="how-i-deliver">
       <div class="shell">
-        <div class="band-head reveal">
-          <span class="mono-kicker kicker-gold">HOW I OPERATE</span>
-          <h2>What I Bring</h2>
-          <p class="band-sub light-sub">End-to-end ownership from messy operational discovery to tested, adopted production systems.</p>
+        <div class="band-head-center reveal">
+          <span class="mono-kicker kicker-sky">OPERATING MODEL</span>
+          <h2>From Business Bottleneck to Live Production</h2>
+          <p class="band-sub sub-light">I own the full path: stakeholder discovery, SOP/JSON specs, LLM-first build, Playwright QA, and client training.</p>
         </div>
 
-        <!-- Animated Architectural SVG Flow Board -->
-        <div class="pipeline-board reveal">
-          <svg class="pipeline-svg" viewBox="0 0 960 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Discover, Build, Ship FDE Delivery Pipeline">
-            <!-- Subtle field grid lines -->
-            <line x1="20" y1="20" x2="940" y2="20" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
-            <line x1="20" y1="130" x2="940" y2="130" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
-            <line x1="480" y1="20" x2="480" y2="130" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
-            <circle cx="480" cy="75" r="34" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+        <div class="pipeline-shell reveal">
+          <svg class="pipeline-svg" viewBox="0 0 960 135" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Discover, Build, Ship Pipeline">
+            <line x1="20" y1="68" x2="940" y2="68" stroke="rgba(148,163,184,0.18)" stroke-width="1.5" />
+            <path class="flow-dash" d="M 185 68 Q 330 22 452 64" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="7 6" />
+            <path class="flow-dash" d="M 508 72 Q 645 112 775 68" stroke="#34D399" stroke-width="2.5" stroke-dasharray="7 6" />
 
-            <!-- Animated flow curves -->
-            <path class="flow-dash" d="M 190 75 Q 325 32 452 70" stroke="#FACC15" stroke-width="3" stroke-dasharray="8 7" />
-            <path class="flow-dash" d="M 508 80 Q 645 118 770 75" stroke="#FACC15" stroke-width="3" stroke-dasharray="8 7" />
-
-            <!-- Nodes -->
-            <g transform="translate(155,75)">
-              <circle r="24" fill="#1D4ED8" stroke="#FACC15" stroke-width="3" />
-              <text x="0" y="6" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-weight="700" font-size="16">01</text>
-              <text x="0" y="-36" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-weight="700" font-size="13">DISCOVER</text>
+            <g transform="translate(155,68)">
+              <circle r="22" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5" />
+              <text x="0" y="5" text-anchor="middle" fill="#F8FAFC" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="14">01</text>
+              <text x="0" y="-34" text-anchor="middle" fill="#93C5FD" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12">DISCOVER &amp; ROI</text>
             </g>
 
-            <g transform="translate(480,75)">
-              <circle r="24" fill="#1D4ED8" stroke="#FACC15" stroke-width="3" />
-              <text x="0" y="6" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-weight="700" font-size="16">02</text>
-              <text x="0" y="-36" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-weight="700" font-size="13">BUILD LLM-FIRST</text>
+            <g transform="translate(480,68)">
+              <circle r="22" fill="#1E293B" stroke="#60A5FA" stroke-width="2.5" />
+              <text x="0" y="5" text-anchor="middle" fill="#F8FAFC" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="14">02</text>
+              <text x="0" y="-34" text-anchor="middle" fill="#93C5FD" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12">BUILD LLM-FIRST</text>
             </g>
 
-            <g transform="translate(805,75)">
-              <circle r="24" fill="#1D4ED8" stroke="#FACC15" stroke-width="3" />
-              <text x="0" y="6" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-weight="700" font-size="16">03</text>
-              <text x="0" y="-36" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-weight="700" font-size="13">TEST &amp; SHIP</text>
+            <g transform="translate(805,68)">
+              <circle r="22" fill="#1E293B" stroke="#34D399" stroke-width="2.5" />
+              <text x="0" y="5" text-anchor="middle" fill="#F8FAFC" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="14">03</text>
+              <text x="0" y="-34" text-anchor="middle" fill="#6EE7B7" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12">TEST &amp; SHIP LIVE</text>
             </g>
           </svg>
         </div>
 
-        <div class="trio-grid">
-          <article class="gold-card reveal">
-            <div class="gold-top">
-              <span class="num-square">1</span>
-              <h3>Discover &amp; Frame ROI</h3>
-            </div>
-            <p class="gold-lead">Business &amp; SOP Architecture</p>
-            <p class="gold-copy">Sit with non-technical teams, diagnose revenue/labor leaks, and write clear BRDs, PRDs, calling SOPs, and JSON contracts.</p>
-            <div class="gold-foot">TileTalk SOPs &middot; Healthcare RCM</div>
+        <div class="pillar-grid">
+          <article class="navy-card reveal">
+            <span class="step-pill">01 &bull; STRATEGY</span>
+            <h3>Discover &amp; Frame ROI</h3>
+            <p>Shadow real users, locate labor and revenue leaks, and translate messy requirements into BRDs, PRDs, calling SOPs, and strict JSON contracts.</p>
           </article>
 
-          <article class="gold-card reveal" style="--delay: 80ms">
-            <div class="gold-top">
-              <span class="num-square">2</span>
-              <h3>Build LLM-First</h3>
-            </div>
-            <p class="gold-lead">AI Agents &amp; Full-Stack Code</p>
-            <p class="gold-copy">Turn specs into working Python, .NET, React.js, Rust, and custom RAG systems using OpenAI, Gemini fallback, and Claude Code.</p>
-            <div class="gold-foot">Python &middot; .NET &middot; React &middot; Semantic Kernel</div>
+          <article class="navy-card reveal" style="--delay: 80ms">
+            <span class="step-pill">02 &bull; EXECUTION</span>
+            <h3>Build LLM-First Software</h3>
+            <p>Turn specifications directly into Python, .NET, React.js, Rust, and custom RAG systems using OpenAI, Gemini fallback, Semantic Kernel, and Claude Code.</p>
           </article>
 
-          <article class="gold-card reveal" style="--delay: 160ms">
-            <div class="gold-top">
-              <span class="num-square">3</span>
-              <h3>Test &amp; Ship Live</h3>
-            </div>
-            <p class="gold-lead">Playwright QA &amp; Client Rollout</p>
-            <p class="gold-copy">Run functional and Playwright E2E tests, coordinate engineering releases, manage UAT sign-off, and train real users.</p>
-            <div class="gold-foot">~30% triage cut &middot; ~20% faster delivery</div>
+          <article class="navy-card reveal" style="--delay: 160ms">
+            <span class="step-pill">03 &bull; ADOPTION</span>
+            <h3>Verify &amp; Deploy to Clients</h3>
+            <p>Run automated Playwright checks and manual QA, coordinate engineering releases, manage client UAT sign-off, and train teams post-launch.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- BAND 3: Unified Work Experience Projects (Parchment Band — Zero Duplicate Sections) -->
-    <section class="band band-parchment" id="work-projects">
+    <!-- BAND 3: Unified Work Experience Projects -->
+    <section class="band band-white" id="work-projects">
       <div class="shell">
         <div class="band-head-row reveal">
           <div>
             <span class="mono-kicker">CLIENT &amp; ORGANIZATION DELIVERIES</span>
             <h2>Work Experience Projects</h2>
-            <p class="band-sub">Interactive live previews and real business outcomes from production client systems.</p>
+            <p class="band-sub">One unified view of shipped client platforms with interactive previews and business outcomes.</p>
           </div>
           <div class="filter-group" id="workFilterBar">
             <button class="filter-chip active" type="button" data-filter="all">All (5)</button>
@@ -203,20 +194,20 @@
         <div class="work-grid" id="workProjectsGrid"></div>
 
         <div class="extra-work-strip reveal">
-          <span class="mono-kicker">ALSO SHIPPED AT WORK</span>
-          <p><strong>AI-Powered LMS &amp; Enrollment Funnel</strong> (EdTech PRDs, BPMN &amp; Power BI retention dashboards) &middot; <strong>Competitor Catalog Intelligence</strong> (Automated web scraping/RPA &amp; AI catalog matching)</p>
+          <span class="mono-kicker">ALSO DELIVERED</span>
+          <p><strong>AI-Powered LMS &amp; Enrollment Funnel</strong> (EdTech PRDs, BPMN &amp; Power BI retention dashboards) &middot; <strong>Competitor Catalog Intelligence</strong> (Automated scraping/RPA &amp; AI catalog matching)</p>
         </div>
       </div>
     </section>
 
-    <!-- BAND 4: Personal R&D & Shipped Systems (Deep Ink Charcoal Band with Real Screenshots & GitHub URLs) -->
-    <section class="band band-charcoal" id="personal-projects">
+    <!-- BAND 4: Personal R&D Projects (Real Screenshots & GitHub URLs) -->
+    <section class="band band-obsidian" id="personal-projects">
       <div class="shell">
         <div class="band-head-row reveal">
           <div>
-            <span class="mono-kicker kicker-gold">INDEPENDENT BUILDS &bull; REAL REPOS &amp; SCREENSHOTS</span>
+            <span class="mono-kicker kicker-sky">INDEPENDENT BUILDS &bull; REAL REPOS &amp; SCREENSHOTS</span>
             <h2>Personal Learning &amp; R&amp;D Projects</h2>
-            <p class="band-sub light-sub">Systems I designed, coded using LLM tools, tested, and shipped on my own time.</p>
+            <p class="band-sub sub-light">Operating systems, autonomous agents, and browser automation built end-to-end using LLM tools.</p>
           </div>
         </div>
 
@@ -224,8 +215,8 @@
       </div>
     </section>
 
-    <!-- BAND 5: Career Timeline (with Explicit Tenure Pills) + Academic Degrees & Tech Stack -->
-    <section class="band band-ivory" id="career">
+    <!-- BAND 5: Career Timeline (with Exact Years & Months Tags) + Education -->
+    <section class="band band-alabaster" id="career">
       <div class="shell career-split">
         <div class="reveal">
           <span class="mono-kicker">CAREER TIMELINE</span>
@@ -310,28 +301,28 @@
           </div>
 
           <div class="cert-wrap">
-            <span class="badge-chip badge-ivory">Microsoft &amp; LinkedIn BA Essentials</span>
-            <span class="badge-chip badge-ivory">Data Analytics Diploma (Python, Django, Power BI, SQL)</span>
-            <span class="badge-chip badge-ivory">GenAI: Foundations to Advanced (In Progress)</span>
-            <span class="badge-chip badge-ivory">ADIT (15 Months)</span>
+            <span class="cert-chip">Microsoft &amp; LinkedIn BA Essentials</span>
+            <span class="cert-chip">Data Analytics Diploma (Python, Django, Power BI, SQL)</span>
+            <span class="cert-chip">GenAI: Foundations to Advanced (In Progress)</span>
+            <span class="cert-chip">ADIT (15 Months)</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- BAND 6: Direct Contact CTA (Warm Gold Tactile Card on Parchment) -->
-    <section class="band band-parchment" id="contact">
+    <!-- BAND 6: Contact CTA -->
+    <section class="band band-white" id="contact">
       <div class="shell">
-        <div class="hire-banner reveal">
+        <div class="cta-banner reveal">
           <div>
-            <span class="mono-kicker">READY TO SHIP</span>
+            <span class="mono-kicker kicker-sky">DIRECT CONTACT</span>
             <h2>Need a Forward Deployed Engineer who connects business ROI to live AI code?</h2>
-            <p>Available globally for remote roles and international relocation.</p>
+            <p class="sub-light">Available globally for remote roles and international relocation.</p>
           </div>
-          <div class="hero-cta-row">
-            <a href="mailto:akshat.jindal.business@gmail.com" class="btn btn-cobalt">EMAIL AKSHAT</a>
-            <button class="btn btn-ivory" id="copyEmailBtn" type="button">COPY EMAIL</button>
-            <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ivory">RESUME PDF &darr;</a>
+          <div class="hero-actions" style="margin-bottom:0">
+            <a href="mailto:akshat.jindal.business@gmail.com" class="btn btn-primary">Email Akshat</a>
+            <button class="btn btn-dark-outline" id="copyEmailBtn" type="button">Copy Email</button>
+            <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-dark-outline">Resume PDF &darr;</a>
           </div>
         </div>
       </div>
@@ -345,7 +336,7 @@
     </div>
   </footer>
 
-  <!-- Full Case Study Modal -->
+  <!-- Executive Case Study Modal -->
   <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-dialog">
       <div class="modal-header">
@@ -360,6 +351,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>
