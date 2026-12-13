@@ -242,6 +242,17 @@ body {
 .btn-sm {
   padding: 7px 13px;
   font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 440px) {
+  .topbar .btn-sm {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+  }
+  .brand-meta small {
+    display: none;
+  }
 }
 
 .btn-primary {
