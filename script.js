@@ -89,27 +89,27 @@ const WORK_PROJECTS = [
     title: "TileTalk (T-I-L-E-T-A-L-K) — Call Scoring, Analytics & Chatbot",
     org: "Webority Technologies • Major Tile Brand (like Kajaria)",
     badge: "Python + React + OpenAI/Gemini",
-    outcomePill: "100% Automated SOP Scoring",
-    flowLabel: "Call Scoring & Analytics Architecture",
+    outcomePill: "100% Automated Call Scoring",
+    flowLabel: "Call Recording -> JSON -> SOP Scoring -> Dashboard",
     flow: ["CRM Call Audio", "Python Transcript -> JSON", "SOP Parameter Matcher", "OpenAI + Gemini 3.5 / 3.0", "Analytics Dashboard & Chatbot"],
     kpis: [
       { val: "100%", label: "Call Audit Coverage" },
-      { val: "0", label: "Extra QA Headcount" },
-      { val: "3.5 / 3.0", label: "Gemini Fallback Chain" }
+      { val: "0", label: "Extra QA Staff Needed" },
+      { val: "3.5 / 3.0", label: "Gemini Fallback Models" }
     ],
-    realUsers: "Regional sales managers, call-center QA leads & support supervisors",
+    realUsers: "Regional sales managers, call-center QA leads, and customer support supervisors reviewing rep performance",
     problem:
-      "Hundreds of daily CRM sales & support calls sat unreviewed; managers had no fast way to audit SOP adherence or objections without listening to hours of audio.",
+      "A major tile brand (like Kajaria) was getting hundreds of CRM sales and support calls daily, but managers had no way to check if reps followed calling SOPs, answered buyer questions properly, or handled objections without manually listening to hours of audio.",
     steps: [
-      "Defined multiple calling SOPs, buyer-handling criteria, and objective scoring weights with sales & QA stakeholders.",
-      "Built the Python backend + React.js dashboard end-to-end using LLM coding tools, converting raw call recordings into strict JSON and scoring every SOP parameter.",
-      "Integrated OpenAI with Gemini 3.5 Flash & 3.0 Flash Lite fallback plus an interactive dashboard chatbot for instant manager Q&A."
+      "Owned the project end-to-end from gathering requirements and writing SOPs through full coding using LLM tools.",
+      "Turned raw call recordings into clean JSON, matched every calling SOP parameter against that JSON, and scored each call objectively.",
+      "Built the Python backend, React.js analytics dashboard, and a dashboard chatbot using OpenAI with Gemini 3.5 Flash & 3.0 Flash Lite as fallback."
     ],
     stack: ["Python", "React.js", "OpenAI", "Gemini 3.5 Flash", "Gemini 3.0 Flash Lite", "JSON Scoring", "Built with LLM Tools"],
     businessImpact:
-      "Replaced random manual listening with 100% automated SOP scoring across every call—surfacing deal blockers without adding QA headcount.",
+      "Replaced random manual call sampling with 100% automated SOP scoring across every call — helping managers spot sales leaks quickly without hiring extra QA staff.",
     humanImpact:
-      "Managers spend time coaching reps with objective data instead of scrubbing through raw audio files."
+      "Managers spend their time coaching reps with clear facts instead of listening to long recordings, and reps get fair, data-backed feedback."
   },
   {
     id: "healthcare-rcm",
@@ -118,27 +118,27 @@ const WORK_PROJECTS = [
     title: "US Healthcare Revenue Cycle Management (RCM)",
     org: "Webority Technologies • US Healthcare",
     badge: ".NET + React + Azure AI Foundry",
-    outcomePill: "~30% Triage Cut",
-    flowLabel: "EHR-to-Claim Triage Architecture",
+    outcomePill: "~30% Less Manual Triage",
+    flowLabel: "EHR Data -> Claim Checks -> Priority Billing Queue",
     flow: ["EHR / EMR Feeds", ".NET Core APIs", "Azure AI Foundry", "Semantic Kernel", "Priority Billing Queue"],
     kpis: [
       { val: "~30%", label: "Manual Triage Cut" },
       { val: "~20%", label: "Faster Releases" },
-      { val: "Pre-Submit", label: "Denial Catch Gate" }
+      { val: "Pre-Submit", label: "Catch Errors Early" }
     ],
-    realUsers: "US medical billing specialists & denial ops teams",
+    realUsers: "US medical billing specialists, denial management teams, and RCM operations leads",
     problem:
-      "Fragmented EHR/EMR records and manual claim sorting caused avoidable payer denials and delayed reimbursements.",
+      "US healthcare billing teams were losing time and money every week due to scattered EHR/EMR data, manual claim sorting, and avoidable payer denials that delayed payments.",
     steps: [
-      "Worked as Business & Technical BA alongside engineering to map clinical-to-billing charge capture and EHR/EMR API requirements.",
-      "Designed claim validation rules, denial root-cause logic, and priority work-queue routing powered by Azure AI Foundry and Semantic Kernel agents.",
-      "Ran UAT cycles and trained US billing ops teams so claims are fixed before payer submission."
+      "Worked as Business & Technical BA with engineers to map clinical-to-billing workflows and EHR/EMR API integration requirements.",
+      "Designed claim check rules, denial root-cause logic, and priority work queues powered by Azure AI Foundry and Microsoft Semantic Kernel agents.",
+      "Ran UAT testing and trained US billing teams using LLM tools across discovery, specs, and prototype checks."
     ],
     stack: [".NET", "React.js", "Azure AI Foundry", "Semantic Kernel", "SQL", "Power BI", "LLM Tools"],
     businessImpact:
-      "Contributed to ~30% less manual triage and ~20% faster releases, accelerating claim reimbursement cycles.",
+      "Helped cut ~30% of manual triage work and speed up software releases by ~20%, letting billing teams catch claim issues before submission.",
     humanImpact:
-      "Billing staff fix claim errors before submission instead of chasing rejections for weeks."
+      "Billing teams fix missing claim info right away instead of chasing rejected claims for weeks."
   },
   {
     id: "qr-label-studio",
@@ -148,26 +148,26 @@ const WORK_PROJECTS = [
     org: "End-to-End Python Automation",
     badge: "Python Automation",
     outcomePill: "Zero Manual Formatting",
-    flowLabel: "Deterministic Bulk Automation Flow",
+    flowLabel: "Upload URLs -> Shorten -> Bulk QR Download",
     flow: ["Upload URL File", "Python Backend", "Short-Link API", "Bulk QR Render", "Instant Local Download"],
     kpis: [
-      { val: "1 Upload", label: "Full Batch Workflow" },
+      { val: "1 Upload", label: "Whole Batch Done" },
       { val: "0", label: "Runtime AI Agents" },
-      { val: "100%", label: "Manual Effort Replaced" }
+      { val: "100%", label: "Manual Work Replaced" }
     ],
-    realUsers: "Non-technical packaging, SKU & marketing ops staff",
+    realUsers: "Non-technical packaging, SKU operations, and marketing team members",
     problem:
-      "Staff spent hours manually shortening product URLs and creating branded QR codes one by one.",
+      "Packaging and operations staff spent hours manually shortening long lists of product URLs and generating branded QR labels one by one, slowing down bulk campaigns.",
     steps: [
-      "Gathered labeling bottlenecks directly from packaging & ops teams to replace repetitive manual steps.",
-      "Built end-to-end in Python using LLM coding tools (pure deterministic automation inside the runtime app—no AI agents).",
-      "Connected file upload -> URL-shortening APIs -> bulk QR code generation -> instant local download in seconds."
+      "Talked directly with packaging and ops staff to remove repetitive manual formatting from daily campaigns.",
+      "Built the entire workflow end-to-end in Python using LLM coding tools (pure deterministic code inside the running app — no AI agents at runtime).",
+      "Users upload one file of URLs; Python hits the URL-shortening API, builds print-ready QR codes in bulk, and downloads them straight to their computer in seconds."
     ],
     stack: ["Python", "URL Shortener API", "QR Libraries", "Bulk Export", "Built with LLM Tools"],
     businessImpact:
-      "Replaced repetitive manual effort with one-upload automation—saving hours per batch with zero copy-paste errors.",
+      "Replaced slow manual copy-paste work with a single file upload — saving hours per batch with zero human formatting mistakes.",
     humanImpact:
-      "Ops staff finish bulk QR packaging jobs independently in seconds."
+      "Non-technical staff finish bulk packaging QR jobs on their own in seconds."
   },
   {
     id: "survey-illustrator",
@@ -176,27 +176,27 @@ const WORK_PROJECTS = [
     title: "AI Survey-to-Adobe Illustrator Pipeline",
     org: "Webority Technologies (In Progress)",
     badge: ".NET + Craft Card + MS AI",
-    outcomePill: "Automated .ai Output",
-    flowLabel: "Survey-to-Illustrator Pipeline",
+    outcomePill: "Ready-to-Use .ai Files",
+    flowLabel: "Survey Submissions -> AI Mapping -> Ready .ai Output",
     flow: ["Survey URLs & Images", "Microsoft AI Framework", ".NET + React.js", "Craft Card Library", "Ready .ai File"],
     kpis: [
       { val: "Multi-Section", label: "Text + URLs + Images" },
-      { val: "Craft Card", label: "Open-Source .ai Engine" },
+      { val: "Craft Card", label: "Open-Source .ai Tool" },
       { val: ".NET + React", label: "Production Stack" }
     ],
-    realUsers: "Graphic designers, survey coordinators & end clients",
+    realUsers: "Graphic designers, survey coordinators, and end clients waiting for design files",
     problem:
-      "Designers manually copied text, URLs, and uploaded images from multi-section surveys into Adobe Illustrator files by hand.",
+      "Designers receive multi-section survey submissions packed with text details, URLs, and uploaded images that they currently copy, resize, and format into Adobe Illustrator files by hand.",
     steps: [
-      "Ingests multi-section survey submissions containing structured fields, URLs, and uploaded images.",
-      "Uses the latest Microsoft AI framework on a .NET backend & React.js frontend to normalize and map every element to exact template coordinates.",
-      "Generates ready-to-use Adobe Illustrator files programmatically via the open-source Craft Card library (accelerated with LLM tools)."
+      "Building an AI automation pipeline on a .NET backend and React.js frontend using the latest Microsoft AI framework.",
+      "Parses submitted survey text, URLs, and uploaded images across all survey sections and places every detail cleanly onto the layout template.",
+      "Generates ready-to-open Adobe Illustrator files automatically via the open-source Craft Card library, built using LLM tools."
     ],
     stack: [".NET", "React.js", "Craft Card Library", "Microsoft AI Framework", "Built with LLM Tools"],
     businessImpact:
-      "Targets near-complete elimination of manual designer layout hours per survey while preventing formatting errors.",
+      "Aims to eliminate manual designer layout hours per survey and cut wait time from slow manual queues to automated file generation.",
     humanImpact:
-      "Frees designers from copy-paste formatting so clients receive deliverables far faster."
+      "Frees skilled designers from repetitive copy-paste formatting so clients receive deliverables much faster."
   },
   {
     id: "voice-web-chatbot",
@@ -206,26 +206,26 @@ const WORK_PROJECTS = [
     org: "Webority Technologies",
     badge: "Python + STT/TTS + Custom RAG",
     outcomePill: "Real-Time Multi-Language",
-    flowLabel: "Real-Time Voice & RAG Pipeline",
+    flowLabel: "Voice / Chat -> Live STT -> Custom RAG -> Live TTS",
     flow: ["Live Audio / Chat", "Real-Time STT", "Custom Python RAG", "OpenAI LLM", "Real-Time TTS"],
     kpis: [
-      { val: "Real-Time", label: "Live STT & TTS" },
+      { val: "Real-Time", label: "Live Voice & Chat" },
       { val: "Custom RAG", label: "Built From Scratch" },
       { val: "Python", label: "End-to-End Backend" }
     ],
-    realUsers: "Multi-language end callers, web users & support admins",
+    realUsers: "Multi-language callers, website visitors, and client support admins",
     problem:
-      "Rigid phone IVR menus frustrated multi-language callers and drove up live-agent support costs.",
+      "Support teams faced heavy incoming calls and chats across multiple languages, where rigid press-1 phone menus frustrated customers and raised live-agent costs.",
     steps: [
-      "Built the entire voice and web chat backend end-to-end in Python using the OpenAI API.",
-      "Wired real-time Speech-to-Text (STT) and Text-to-Speech (TTS) across multiple languages for natural live conversations.",
-      "Built a custom Retrieval-Augmented Generation (RAG) pipeline from scratch so replies stay grounded in verified client docs."
+      "Built the entire backend in Python from start to finish using the OpenAI API.",
+      "Added real-time Speech-to-Text (STT) and Text-to-Speech (TTS) across multiple languages so callers can talk naturally.",
+      "Built a custom RAG engine from scratch using LLM coding tools so every answer comes from verified client documents."
     ],
     stack: ["Python", "OpenAI API", "Real-Time STT & TTS", "Custom RAG", "Built with LLM Tools"],
     businessImpact:
-      "Automated first-line multi-language resolution across voice and chat, lowering live-agent escalation load.",
+      "Handled first-line multi-language customer queries automatically across voice and chat, lowering support team escalation load.",
     humanImpact:
-      "Callers get fast, natural answers in their own language instead of rigid phone trees."
+      "Callers get quick, helpful answers in their own language instead of getting stuck in automated phone trees."
   }
 ];
 
@@ -236,21 +236,21 @@ const PERSONAL_PROJECTS = [
     title: "ENGO.STUDIO — AI-Native Operating System & Desktop IDE",
     org: "Personal R&D • Public GitHub Repo + Desktop OS",
     badge: "Rust + Web + AI Terminal + Cloud",
-    outcomePill: "Single .exe FDE OS",
-    flowLabel: "Connected OS, Terminal, Model Vault & Cloud Control",
+    outcomePill: "Single .exe AI Workspace",
+    flowLabel: "OS, 4-Split ConPTY Terminal, AI Vault & Cloud Connected",
     flow: ["Windows ConPTY 4-Split", "Claude Code PTY CLI", "Encrypted Model Vault", "Rust Axum + Jailroot", "Cloudflare Kill-Switch"],
     kpis: [
-      { val: "6 Crates", label: "Native Rust Backend" },
-      { val: "4-Split", label: "Windows ConPTY Terminal" },
+      { val: "6 Crates", label: "Rust Backend" },
+      { val: "4-Split", label: "Windows AI Terminal" },
       { val: "Cloudflare KV", label: "Remote Kill-Switch" }
     ],
-    realUsers: "Forward deployed engineers, AI builders & technical PMs",
+    realUsers: "Forward deployed engineers, AI builders, and technical PMs",
     problem:
-      "Engineers lose momentum switching across separate terminals, model API vaults, cloud/GitHub configs, Agile boards, and client license controls.",
+      "I wanted one desktop workspace where my operating system, AI terminal, API keys, cloud/GitHub setup, and sprint boards all work together instead of switching across five separate tools.",
     steps: [
-      "Engineered a 6-crate Rust backend (Axum HTTP/WebSocket server, portable-pty Windows ConPTY terminal, WorkspaceSandbox path jailroot, rust-embed UI bundling) using LLM coding tools.",
-      "Linked an interactive Claude Code PTY CLI and encrypted Universal AI Model Vault (Claude, Gemini, OpenAI, local llama.cpp/vLLM) directly with the OS workspace.",
-      "Added Agile/QA telemetry boards and a Cloudflare Workers + KV remote kill-switch control plane inside one standalone .exe."
+      "Built a 6-crate Rust backend (Axum server, Windows ConPTY 4-way terminal, workspace path jailroot, single-.exe asset bundling) using LLM tools.",
+      "Wired an interactive Claude Code terminal directly to an encrypted Model Vault (Claude, Gemini, OpenAI, local llama.cpp/vLLM) inside the OS.",
+      "Added Agile/QA boards, token usage telemetry, and a Cloudflare Workers + KV remote kill-switch inside one standalone desktop app."
     ],
     stack: ["Rust (Tokio, Axum, ConPTY)", "Node.js (xterm.js, node-pty)", "Claude Code PTY", "Cloudflare Workers & KV", "Built with LLM Tools"],
     businessImpact:
@@ -273,26 +273,26 @@ const PERSONAL_PROJECTS = [
     org: "Personal R&D • Public Open-Source Repo",
     badge: "Python + GitHub Actions + Gemini",
     outcomePill: "$0/mo • 99.9% Autonomous",
-    flowLabel: "Twice-Daily Content Automation Pipeline",
+    flowLabel: "Trends -> Memory Check -> Gemini Draft & Judge -> LinkedIn",
     flow: ["Google & HN Trends", "15-Post Memory Check", "Gemini + 6-Pt Judge", "Carousel / FLUX Visual", "LinkedIn REST Publish"],
     kpis: [
       { val: "$0.00/mo", label: "Free-Tier Stack" },
       { val: "0 min/wk", label: "Manual Review" },
-      { val: "6-Point", label: "AI Reflexion Judge" }
+      { val: "6-Point", label: "Self-Review Judge" }
     ],
-    realUsers: "Founders, consultants & product/engineering leaders",
+    realUsers: "Founders, consultants, and product or engineering leaders",
     problem:
-      "Consistent LinkedIn posts and visual carousels cost $3k–$5k/mo via agencies or 15+ hrs/week manually.",
+      "Keeping a LinkedIn profile active with real, practitioner-level posts and carousels costs $3,000–$5,000/month with agencies or takes 15+ hours a week manually.",
     steps: [
-      "Built a twice-daily GitHub Actions pipeline scraping Google & Hacker News trends with 15-post deduplication memory.",
-      "Drafts practitioner posts via Gemini multi-model fallback and self-critiques with a 6-point Reflexion quality judge.",
-      "Generates 3-slide dark-mode PDF carousels or FLUX visuals and publishes automatically via LinkedIn REST APIs."
+      "Built a twice-daily GitHub Actions pipeline end-to-end using LLM tools that pulls Google & Hacker News trends and avoids repeats with a 15-post memory log.",
+      "Drafts natural, practitioner-toned posts with Gemini fallback models (2.5/2.0/1.5-Flash) and checks quality using a 6-point self-review judge.",
+      "Generates 3-slide dark-mode PDF carousels or FLUX visuals and publishes straight through LinkedIn REST APIs."
     ],
     stack: ["Python 3.11+", "GitHub Actions", "Gemini API", "Pollinations FLUX", "LinkedIn REST APIs", "Built with LLM Tools"],
     businessImpact:
-      "Runs at $0.00/month and 0 minutes/week of manual review, replacing agency retainers.",
+      "Runs at $0.00/month on free-tier infrastructure with 0 minutes/week of manual editing, replacing expensive agency retainers.",
     humanImpact:
-      "Keeps LinkedIn consistently active with practitioner posts without writing burnout.",
+      "Keeps LinkedIn consistently active without weekly writing burnout.",
     gallery: [
       { label: "3-Slide PDF Carousel", src: "assets/screenshots/linkedin_carousel_preview.png" },
       { label: "FLUX Studio Visual", src: "assets/screenshots/linkedin_flux_preview.png" }
@@ -308,26 +308,26 @@ const PERSONAL_PROJECTS = [
     org: "Personal R&D • Automation Repos",
     badge: "Playwright + Claude + Runners",
     outcomePill: "India + GCC Automation",
-    flowLabel: "Scheduled Job Discovery & Profile Refresh",
+    flowLabel: "Scheduled Refresh -> Claude Job Scoring -> Safe Human Submit",
     flow: ["GitHub Actions / Scheduler", "Playwright Persistent Auth", "Claude JD Scorer", "Retry & Desktop Alerts", "1-Click Human Submit"],
     kpis: [
       { val: "2 Markets", label: "India + GCC / UAE" },
-      { val: "Daily", label: "Automated Refreshes" },
-      { val: "Human Gate", label: "Safe 1-Click Submit" }
+      { val: "Daily", label: "Auto Profile Refresh" },
+      { val: "Human Gate", label: "Manual Submit Check" }
     ],
-    realUsers: "Active job seekers targeting Indian & GCC/global roles",
+    realUsers: "Active job seekers applying to Indian and GCC/international roles",
     problem:
-      "Profiles drop in recruiter rankings when stale, and manually refreshing portals + tailoring cover notes wastes hours daily.",
+      "Profiles lose recruiter visibility when not updated daily, and manually refreshing job portals and tailoring cover notes wastes hours every week.",
     steps: [
-      "Built Playwright bots with persistent browser profiles, exponential-backoff retries, and Windows Task Scheduler catch-up.",
-      "Wired self-hosted GitHub Actions runners for scheduled domestic and GCC/UAE profile freshness updates.",
-      "Added Claude-assisted job scoring, salary gating, and tailored cover notes with safe human-confirm gates."
+      "Built Playwright bots end-to-end with LLM tools (naukri-profile-updater, naukrigulf-profile-updater) using saved browser profiles, retry backoff, and Windows Task Scheduler catch-up.",
+      "Connected self-hosted GitHub Actions runners and desktop alerts so domestic and GCC/UAE profile updates never silently fail.",
+      "Added Claude-assisted job matching, salary filters, and tailored cover notes with a safe human-confirm check before final submission."
     ],
     stack: ["Python", "Playwright", "Claude API", "GitHub Actions Runners", "Windows Task Scheduler", "Built with LLM Tools"],
     businessImpact:
-      "Automates daily recruiter visibility refreshes across Indian and GCC/UAE portals.",
+      "Removes repetitive daily job portal upkeep across Indian and GCC/UAE portals while keeping outreach focused.",
     humanImpact:
-      "Saves hours weekly while keeping final submissions targeted and human-approved.",
+      "Saves hours every week while ensuring every submitted application is manually confirmed.",
     gallery: [],
     links: [
       { label: "naukri-profile-updater", url: "https://github.com/BA-AkshatJindal/naukri-profile-updater" },
