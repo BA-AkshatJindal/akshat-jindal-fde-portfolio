@@ -1,377 +1,464 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Akshat Jindal — Forward Deployed Engineer | AI &amp; LLM Systems</title>
-  <meta name="description" content="Portfolio of Akshat Jindal — Forward Deployed Engineer combining Business Analysis, Product Management, and LLM-first software engineering." />
+  <title>Akshat Jindal — Forward Deployed Engineer &amp; AI Product Builder</title>
+  <meta name="description" content="Akshat Jindal — Forward Deployed Engineer combining Business Analysis, Product Management, and LLM-first full-stack delivery." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
-
-  <!-- Top Navigation -->
+  <!-- Sticky Navigation -->
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#top" class="brand">
         <span class="brand-mark">AJ</span>
-        <span class="brand-text">Akshat Jindal</span>
-        <span class="brand-tag">FDE</span>
+        <span class="brand-name">Akshat Jindal</span>
+        <span class="brand-divider">/</span>
+        <span class="brand-role">Forward Deployed Engineer</span>
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#about">Who I Am</a>
-        <a href="#skills">Skills</a>
+        <a href="#about">Overview</a>
+        <a href="#skills">Capabilities</a>
         <a href="#experience">Experience</a>
-        <a href="#work-projects">Work Projects</a>
-        <a href="#personal-projects">Personal R&amp;D</a>
-        <a href="#credentials">Education</a>
+        <a href="#work-projects">Client Work</a>
+        <a href="#personal-projects">R&amp;D Systems</a>
+        <a href="#credentials">Credentials</a>
       </nav>
 
       <div class="topbar-actions">
-        <button class="icon-btn" id="themeToggle" aria-label="Toggle light or dark theme" title="Switch theme">
-          <span id="themeIcon">&#9788;</span>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light or dark theme" title="Switch Light / Dark Mode">
+          <span id="themeIcon">&#9790;</span>
         </button>
         <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
-          Download CV
+          Resume PDF
         </a>
-        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">&#9776;</button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu">&#9776;</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero / Who I Am -->
-    <section class="hero container" id="about">
-      <div class="status-pill">
-        <span class="pulse-dot"></span>
-        Open to Global Forward Deployed Engineer &amp; AI Solutions Roles (Remote / Relocation)
+    <!-- Split Editorial Hero -->
+    <section class="hero-band" id="about">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="availability-pill">
+            <span class="status-dot"></span>
+            Available Globally &bull; Forward Deployed Engineer &bull; Technical PM &amp; AI Builder
+          </div>
+
+          <h1 class="hero-title">
+            Business strategy at the front.<br />
+            <span class="accent-underline">Production AI software at the back.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Most people either understand business P&amp;L or write code. I bridge both. Coming from a formal management background (<strong>BBA, B.Com Hons, MBA in IT Management &ndash; AI, DBA candidate</strong>) rather than a traditional B.Tech track, I combine 2.5+ years of Business Analysis and Product Management with an <strong>AI-first, LLM-first engineering workflow</strong>.
+          </p>
+          <p class="hero-lead hero-lead-secondary">
+            I sit with non-technical teams, find where time and money are leaking, design the SOPs and system specs, build and test the software end-to-end (<strong>Python, .NET, React.js, Rust, Playwright</strong>), and train real users until it sticks in production.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work-projects" class="btn btn-primary">Explore Client Case Studies</a>
+            <a href="#personal-projects" class="btn btn-secondary">View Personal R&amp;D</a>
+            <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              Download CV (PDF)
+            </a>
+            <a href="assets/Akshat_Jindal_Universal_Cover_Letter.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              Cover Letter (PDF)
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Panel -->
+        <aside class="exec-panel" aria-label="Executive Snapshot">
+          <div class="exec-panel-header">
+            <span class="mono-label">CANDIDATE DOSSIER</span>
+            <span class="exec-loc">Delhi NCR &rarr; Global Remote / Relocation</span>
+          </div>
+
+          <div class="pillar-trio">
+            <div class="pillar-row">
+              <span class="pillar-tag">01</span>
+              <div>
+                <strong>Business &amp; ROI Framing</strong>
+                <span>P&amp;L thinking, SOP design, stakeholder alignment</span>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <span class="pillar-tag">02</span>
+              <div>
+                <strong>Product &amp; Architecture</strong>
+                <span>Discovery, PRDs/BRDs, BPMN &amp; API schemas</span>
+              </div>
+            </div>
+            <div class="pillar-row">
+              <span class="pillar-tag">03</span>
+              <div>
+                <strong>LLM-First Build &amp; QA</strong>
+                <span>Python, .NET, React, Rust, Playwright &amp; UAT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exec-metrics">
+            <div class="exec-stat">
+              <span class="stat-num">~30%</span>
+              <span class="stat-label">Manual triage overhead eliminated</span>
+            </div>
+            <div class="exec-stat">
+              <span class="stat-num">~20%</span>
+              <span class="stat-label">Faster release turnaround</span>
+            </div>
+            <div class="exec-stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Automated call SOP &amp; QR accuracy</span>
+            </div>
+            <div class="exec-stat">
+              <span class="stat-num">$0/mo</span>
+              <span class="stat-label">Autonomous LinkedIn agent stack</span>
+            </div>
+          </div>
+        </aside>
       </div>
 
-      <h1 class="hero-title">
-        Most people either understand the business side or write code.<br />
-        <span class="gradient-text">I do both, and take ideas all the way to production.</span>
-      </h1>
-
-      <p class="hero-lead">
-        I am <strong>Akshat Jindal</strong>, an <strong>AI-first, LLM-first Forward Deployed Engineer</strong> with 2.5+ years across Business Analysis, Product Management, and hands-on AI software delivery. Coming from a formal business and management background (<strong>BBA, B.Com Hons, MBA in IT Management &ndash; AI, DBA candidate</strong>) rather than a traditional B.Tech track, I use LLM-assisted engineering (<strong>OpenAI, Claude Code, Gemini</strong>) to sit directly with operations teams, gather messy requirements, design SOPs and PRDs, build and test working <strong>Python, .NET, React.js, Rust, and Playwright</strong> systems end-to-end, and train real users into production.
-      </p>
-
-      <div class="hero-cta">
-        <a href="#work-projects" class="btn btn-primary">Explore Work Projects</a>
-        <a href="#personal-projects" class="btn btn-secondary">Explore Personal R&amp;D</a>
-        <a href="assets/Akshat_Jindal_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">
-          Resume PDF
-        </a>
-        <a href="assets/Akshat_Jindal_Universal_Cover_Letter.pdf" target="_blank" rel="noopener" class="btn btn-outline">
-          Cover Letter PDF
-        </a>
-      </div>
-
-      <!-- FDE Execution Lifecycle -->
-      <div class="lifecycle-card">
-        <div class="lifecycle-label">HOW I WORK END-TO-END</div>
-        <div class="lifecycle-steps">
-          <div class="step-item">
-            <span class="step-num">01</span>
-            <strong>Discovery</strong>
-            <span>Sit with stakeholders &amp; map bottlenecks</span>
+      <!-- End-to-End FDE Delivery Model -->
+      <div class="container">
+        <div class="process-strip">
+          <div class="process-head">
+            <span class="mono-label">END-TO-END DELIVERY PLAYBOOK</span>
+            <span class="process-note">How every client and internal engagement moves from ambiguity to production</span>
           </div>
-          <div class="step-item">
-            <span class="step-num">02</span>
-            <strong>Specs &amp; ROI</strong>
-            <span>BRD, PRD, BPMN &amp; API data schemas</span>
+          <div class="process-steps">
+            <div class="process-step">
+              <span class="step-idx">01</span>
+              <strong>Discovery &amp; P&amp;L</strong>
+              <p>Shadow users, locate labor/cost leaks, define success metrics.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-idx">02</span>
+              <strong>PRDs &amp; SOPs</strong>
+              <p>Author BRDs, JSON schemas, BPMN flows &amp; API contracts.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-idx">03</span>
+              <strong>LLM-First Build</strong>
+              <p>Ship Python, .NET, React, Rust &amp; agentic workflows rapidly.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-idx">04</span>
+              <strong>Playwright &amp; QA</strong>
+              <p>Automate E2E tests, verify accuracy &amp; handle edge cases.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-idx">05</span>
+              <strong>Client Rollout</strong>
+              <p>Coordinate engineering release, run UAT &amp; train real users.</p>
+            </div>
           </div>
-          <div class="step-item">
-            <span class="step-num">03</span>
-            <strong>LLM / Code Build</strong>
-            <span>OpenAI, Claude, Python, Rust, React</span>
-          </div>
-          <div class="step-item">
-            <span class="step-num">04</span>
-            <strong>QA &amp; Testing</strong>
-            <span>Playwright automation &amp; edge-case checks</span>
-          </div>
-          <div class="step-item">
-            <span class="step-num">05</span>
-            <strong>Client Rollout</strong>
-            <span>Team deployment, UAT &amp; user training</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Verified Metrics Strip -->
-      <div class="metrics-grid">
-        <div class="metric-card">
-          <div class="metric-val">~30%</div>
-          <div class="metric-desc">Manual triage effort cut via automated routing &amp; AI workflows</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">~20%</div>
-          <div class="metric-desc">Faster release turnaround across cross-functional deliveries</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">100%</div>
-          <div class="metric-desc">Automated CRM call SOP scoring &amp; bulk QR generation accuracy</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">$0/mo</div>
-          <div class="metric-desc">Operating cost of autonomous LinkedIn multi-agent stack</div>
         </div>
       </div>
     </section>
 
-    <!-- Skills Matrix -->
-    <section class="section container" id="skills">
-      <div class="section-head">
-        <span class="eyebrow">CAPABILITIES</span>
-        <h2>Technical, Product &amp; Domain Skills</h2>
-        <p class="section-sub">A unified toolkit covering business planning, product delivery, LLM engineering, and full-stack automation.</p>
-      </div>
+    <!-- Capabilities Matrix -->
+    <section class="band band-alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-label">CAPABILITIES MATRIX</span>
+          <h2>Business, Product &amp; Engineering Toolkit</h2>
+          <p class="section-sub">Balanced across commercial strategy, product management, LLM engineering, and production delivery.</p>
+        </div>
 
-      <div class="skills-grid">
-        <article class="skill-card">
-          <div class="skill-card-head">
-            <span class="skill-badge">01</span>
-            <h3>AI-First &amp; LLM Engineering</h3>
-          </div>
-          <p>Turning raw call audio, multi-section surveys, documents, and manual workflows into structured JSON pipelines, dashboards, and automated outputs.</p>
-          <div class="chip-wrap">
-            <span class="chip">OpenAI APIs</span>
-            <span class="chip">Claude &amp; Claude Code</span>
-            <span class="chip">Gemini 3.5 / 3.0 Fallback</span>
-            <span class="chip">Azure AI Foundry &amp; Semantic Kernel</span>
-            <span class="chip">Real-Time STT &amp; TTS</span>
-            <span class="chip">Custom RAG (From Scratch)</span>
-            <span class="chip">Multi-Agent Pipelines</span>
-            <span class="chip">JSON Scoring &amp; SOPs</span>
-          </div>
-        </article>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-num">01</span>
+              <div>
+                <h3>AI-First &amp; LLM Engineering</h3>
+                <span class="skill-kicker">Reasoning, Voice &amp; Agentic Systems</span>
+              </div>
+            </div>
+            <p>Converting raw audio, multi-section surveys, and unstructured operations into strict JSON pipelines, dashboards, and verified outputs.</p>
+            <div class="chip-wrap">
+              <span class="chip">OpenAI APIs</span>
+              <span class="chip">Claude &amp; Claude Code</span>
+              <span class="chip">Gemini 3.5 / 3.0 Fallback</span>
+              <span class="chip">Azure AI Foundry</span>
+              <span class="chip">Microsoft Semantic Kernel</span>
+              <span class="chip">Real-Time STT &amp; TTS</span>
+              <span class="chip">Custom RAG (From Scratch)</span>
+              <span class="chip">JSON SOP Scoring</span>
+            </div>
+          </article>
 
-        <article class="skill-card">
-          <div class="skill-card-head">
-            <span class="skill-badge">02</span>
-            <h3>Product Management &amp; Business Acumen</h3>
-          </div>
-          <p>Framing the business problem and monetary outcome first, then guiding engineering and operations teams from discovery to production sign-off.</p>
-          <div class="chip-wrap">
-            <span class="chip">Requirement Gathering</span>
-            <span class="chip">ROI &amp; Business Cases</span>
-            <span class="chip">Product Roadmapping</span>
-            <span class="chip">BRD / PRD / FRD</span>
-            <span class="chip">BPMN Mapping</span>
-            <span class="chip">Playwright &amp; UAT QA</span>
-            <span class="chip">Client Onboarding</span>
-            <span class="chip">Jira &amp; Confluence</span>
-          </div>
-        </article>
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-num">02</span>
+              <div>
+                <h3>Product Management &amp; Business Acumen</h3>
+                <span class="skill-kicker">Strategy, Planning &amp; Governance</span>
+              </div>
+            </div>
+            <p>Starting from business ROI and real user friction, then managing scope, specs, engineering handoffs, and UAT adoption.</p>
+            <div class="chip-wrap">
+              <span class="chip">Stakeholder Discovery</span>
+              <span class="chip">ROI &amp; Business Cases</span>
+              <span class="chip">Product Roadmapping</span>
+              <span class="chip">SOP &amp; KPI Design</span>
+              <span class="chip">BRD / PRD / FRD</span>
+              <span class="chip">BPMN Workflows</span>
+              <span class="chip">Playwright &amp; UAT QA</span>
+              <span class="chip">Jira &amp; Confluence</span>
+            </div>
+          </article>
 
-        <article class="skill-card">
-          <div class="skill-card-head">
-            <span class="skill-badge">03</span>
-            <h3>Backend, Systems, Frontend &amp; DevOps</h3>
-          </div>
-          <p>Rapid prototyping and production builds across backend services, browser automation, native desktop tooling, and CI/CD pipelines.</p>
-          <div class="chip-wrap">
-            <span class="chip">Python (FastAPI, Pandas)</span>
-            <span class="chip">.NET &amp; Craft Card</span>
-            <span class="chip">Rust (Tokio, Axum, ConPTY)</span>
-            <span class="chip">React.js &amp; Node.js</span>
-            <span class="chip">Playwright</span>
-            <span class="chip">Cloudflare Workers &amp; KV</span>
-            <span class="chip">SQL &amp; Power BI</span>
-            <span class="chip">GitHub Actions &amp; Azure</span>
-          </div>
-        </article>
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-num">03</span>
+              <div>
+                <h3>Full-Stack, Systems &amp; DevOps</h3>
+                <span class="skill-kicker">End-to-End Implementation</span>
+              </div>
+            </div>
+            <p>Building and shipping production backends, web interfaces, native desktop tools, browser bots, and CI/CD pipelines.</p>
+            <div class="chip-wrap">
+              <span class="chip">Python (FastAPI, Pandas)</span>
+              <span class="chip">.NET &amp; Craft Card</span>
+              <span class="chip">React.js &amp; Node.js</span>
+              <span class="chip">Rust (Tokio, Axum, ConPTY)</span>
+              <span class="chip">Playwright</span>
+              <span class="chip">Cloudflare Workers &amp; KV</span>
+              <span class="chip">SQL &amp; Power BI</span>
+              <span class="chip">GitHub Actions &amp; Azure</span>
+            </div>
+          </article>
 
-        <article class="skill-card">
-          <div class="skill-card-head">
-            <span class="skill-badge">04</span>
-            <h3>Industry Domain Experience</h3>
-          </div>
-          <p>Hands-on domain knowledge across regulated enterprise workflows, operational analytics, and customer-facing SaaS platforms.</p>
-          <div class="chip-wrap">
-            <span class="chip">US Healthcare RCM</span>
-            <span class="chip">EHR / EMR Integrations</span>
-            <span class="chip">CRM Call Intelligence</span>
-            <span class="chip">Survey-to-Illustrator Automation</span>
-            <span class="chip">EdTech &amp; LMS Funnels</span>
-            <span class="chip">Odoo ERP / CRM</span>
-            <span class="chip">FinTech Compliance</span>
-            <span class="chip">SKU &amp; Packaging Ops</span>
-          </div>
-        </article>
+          <article class="skill-card">
+            <div class="skill-head">
+              <span class="skill-num">04</span>
+              <div>
+                <h3>Industry Domain Expertise</h3>
+                <span class="skill-kicker">Production Vertical Knowledge</span>
+              </div>
+            </div>
+            <p>Proven execution across regulated healthcare billing, retail sales QA, print design automation, and enterprise ERP/CRM.</p>
+            <div class="chip-wrap">
+              <span class="chip">US Healthcare RCM</span>
+              <span class="chip">EHR / EMR Workflows</span>
+              <span class="chip">Retail CRM Call QA (TileTalk)</span>
+              <span class="chip">Survey-to-Illustrator Ops</span>
+              <span class="chip">Multilingual Voice/Chat</span>
+              <span class="chip">EdTech &amp; LMS Funnels</span>
+              <span class="chip">Odoo ERP / CRM</span>
+              <span class="chip">SKU &amp; Packaging Ops</span>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Work Experience -->
-    <section class="section container" id="experience">
-      <div class="section-head">
-        <span class="eyebrow">CAREER TIMELINE</span>
-        <h2>Work Experience</h2>
-        <p class="section-sub">2.5+ years bridging business stakeholders, product teams, and production software delivery.</p>
-      </div>
+    <section class="band" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-label">CAREER TRACK RECORD</span>
+          <h2>Work Experience</h2>
+          <p class="section-sub">2.5+ years operating across business analysis, product ownership, and technical delivery.</p>
+        </div>
 
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="timeline-date">Jan 2025 &ndash; Present</span>
-            <span class="timeline-loc">Gurugram, India</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Webority Technologies</h3>
-            <p class="timeline-role">Software Business Analyst &mdash; AI Product &amp; Solutions (Forward Deployed Delivery)</p>
-            <ul>
-              <li>Worked directly with leadership, operations leads, and developers across healthcare, CRM voice analytics, design automation, and EdTech to turn unclear needs into specs, builds, and live releases (~20% faster turnaround).</li>
-              <li>Mapped customer and ops data flows and built automated routing and priority rules, cutting daily manual triage effort by ~30%.</li>
-              <li>Designed and built <strong>TileTalk</strong> (Python + React.js + OpenAI/Gemini fallback), a <strong>Multilingual Real-Time Voice &amp; Web Chatbot</strong> (Python + OpenAI + STT/TTS + custom RAG), and an <strong>AI Survey-to-Adobe Illustrator</strong> pipeline (.NET + React.js + Craft Card + Microsoft AI framework).</li>
-              <li>Ran functional testing and QA, coordinated releases with engineering teams, authored UAT playbooks, and trained client teams post-launch.</li>
-            </ul>
-          </div>
-        </article>
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-aside">
+              <span class="timeline-date">Jan 2025 &ndash; Present</span>
+              <span class="timeline-loc">Gurugram, India</span>
+              <span class="timeline-badge">Current Role</span>
+            </div>
+            <div class="timeline-main">
+              <h3>Webority Technologies</h3>
+              <p class="timeline-role">Software Business Analyst &mdash; AI Product &amp; Solutions (Forward Deployed Delivery)</p>
+              <ul>
+                <li>Partnered directly with executive leadership, operations leads, and engineers across US Healthcare RCM, retail call analytics, design automation, and conversational AI to cut release turnaround by <strong>~20%</strong>.</li>
+                <li>Mapped operational and customer data flows and built automated routing and priority logic, eliminating <strong>~30% of daily manual triage effort</strong>.</li>
+                <li>Designed and built <strong>TileTalk</strong> (Python + React.js + OpenAI/Gemini fallback), a <strong>Multilingual Real-Time Voice &amp; Web Chatbot</strong> (Python + OpenAI + STT/TTS + custom RAG), and an <strong>AI Survey-to-Adobe Illustrator</strong> pipeline (.NET + React.js + Craft Card + Microsoft AI framework).</li>
+                <li>Executed functional QA, coordinated engineering releases, authored UAT playbooks, and trained client operations teams post-launch.</li>
+              </ul>
+            </div>
+          </article>
 
-        <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="timeline-date">Aug 2024 &ndash; Jan 2025</span>
-            <span class="timeline-loc">Noida, India</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Cinntra Infotech Solutions</h3>
-            <p class="timeline-role">Business Analyst &mdash; Enterprise Solutions</p>
-            <ul>
-              <li>Led ERP and CRM requirement workshops with sales, billing, and support teams to remove manual handoffs and automate workflows (~15% operational efficiency gains).</li>
-              <li>Designed relational schemas, field validation rules, and error queues between legacy tools and cloud apps; authored UAT scripts and trained end users.</li>
-            </ul>
-          </div>
-        </article>
+          <article class="timeline-card">
+            <div class="timeline-aside">
+              <span class="timeline-date">Aug 2024 &ndash; Jan 2025</span>
+              <span class="timeline-loc">Noida, India</span>
+            </div>
+            <div class="timeline-main">
+              <h3>Cinntra Infotech Solutions</h3>
+              <p class="timeline-role">Business Analyst &mdash; Enterprise Solutions</p>
+              <ul>
+                <li>Ran ERP and CRM requirement workshops with sales, billing, and support teams to remove manual handoffs and automate core workflows (~<strong>15% operational efficiency gains</strong>).</li>
+                <li>Modeled relational schemas, field-level validation rules, and error queues between legacy tools and cloud apps; authored UAT scripts and trained end users.</li>
+              </ul>
+            </div>
+          </article>
 
-        <article class="timeline-item">
-          <div class="timeline-meta">
-            <span class="timeline-date">Feb 2024 &ndash; Aug 2024</span>
-            <span class="timeline-loc">Noida, India</span>
-          </div>
-          <div class="timeline-body">
-            <h3>Webkul Software</h3>
-            <p class="timeline-role">Business Analyst (Internship) &mdash; Product &amp; ERP Customizations</p>
-            <ul>
-              <li>Mapped customer management, order fulfillment, and inventory workflows into clear configuration specs for modular Odoo ERP builds, reducing rework while lifting delivery predictability by 20% and user adoption by 30%.</li>
-            </ul>
-          </div>
-        </article>
+          <article class="timeline-card">
+            <div class="timeline-aside">
+              <span class="timeline-date">Feb 2024 &ndash; Aug 2024</span>
+              <span class="timeline-loc">Noida, India</span>
+            </div>
+            <div class="timeline-main">
+              <h3>Webkul Software</h3>
+              <p class="timeline-role">Business Analyst (Internship) &mdash; Product &amp; ERP Customizations</p>
+              <ul>
+                <li>Mapped customer management, order fulfillment, and inventory workflows into modular Odoo ERP specs, cutting rework while lifting delivery predictability by <strong>20%</strong> and user adoption by <strong>30%</strong>.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Work Experience Projects -->
-    <section class="section container" id="work-projects">
-      <div class="section-head">
-        <span class="eyebrow">ORGANIZATION DELIVERIES</span>
-        <h2>Work Experience Projects</h2>
-        <p class="section-sub">Client and enterprise systems delivered during my company tenure. Click any project to open the full architecture breakdown and screenshot slot.</p>
-      </div>
+    <section class="band band-alt" id="work-projects">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="mono-label">CLIENT &amp; ORGANIZATION DELIVERIES</span>
+            <h2>Work Experience Projects</h2>
+            <p class="section-sub">Production systems delivered for real business users. Select any project for the full problem, architecture, stack, and ROI breakdown.</p>
+          </div>
+          <div class="filter-bar" id="workFilterBar" role="tablist" aria-label="Filter work projects">
+            <button class="filter-btn active" type="button" data-filter="all">All (5)</button>
+            <button class="filter-btn" type="button" data-filter="ai">LLM &amp; Voice AI</button>
+            <button class="filter-btn" type="button" data-filter="dotnet">.NET &amp; Enterprise</button>
+            <button class="filter-btn" type="button" data-filter="automation">Automation</button>
+          </div>
+        </div>
 
-      <div class="projects-grid" id="workProjectsGrid"></div>
+        <div class="projects-grid" id="workProjectsGrid"></div>
 
-      <div class="other-deliveries">
-        <strong>Additional Enterprise Deliveries:</strong>
-        <span>AI-Powered LMS &amp; Enrollment Funnel (EdTech PRDs, BPMN workflows &amp; Power BI retention dashboards)</span> &bull;
-        <span>Competitor Catalog Intelligence (automated web scraping/RPA &amp; AI catalog matching dashboard)</span>
+        <div class="secondary-note">
+          <strong>Additional Client Deliveries:</strong>
+          AI-Powered LMS &amp; Enrollment Funnel (EdTech PRDs, BPMN workflows &amp; Power BI retention dashboards) &bull;
+          Competitor Catalog Intelligence (automated web scraping/RPA &amp; AI catalog matching dashboard)
+        </div>
       </div>
     </section>
 
     <!-- Personal R&D Projects -->
-    <section class="section container" id="personal-projects">
-      <div class="section-head">
-        <span class="eyebrow">INDEPENDENT BUILDS</span>
-        <h2>Personal Learning &amp; R&amp;D Projects</h2>
-        <p class="section-sub">Systems I designed, coded, tested, and shipped on my own time to solve real workflows and explore AI-first engineering.</p>
-      </div>
+    <section class="band" id="personal-projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-label">INDEPENDENT R&amp;D &amp; SYSTEMS</span>
+          <h2>Personal Learning &amp; R&amp;D Projects</h2>
+          <p class="section-sub">Operating systems, multi-agent pipelines, and Playwright bots designed and built end-to-end on my own.</p>
+        </div>
 
-      <div class="projects-grid" id="personalProjectsGrid"></div>
+        <div class="projects-grid" id="personalProjectsGrid"></div>
+      </div>
     </section>
 
-    <!-- Education & Credentials -->
-    <section class="section container" id="credentials">
-      <div class="section-head">
-        <span class="eyebrow">ACADEMIC &amp; CERTIFICATIONS</span>
-        <h2>Education &amp; Credentials</h2>
-      </div>
+    <!-- Education & Certifications -->
+    <section class="band band-alt" id="credentials">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-label">FOUNDATION</span>
+          <h2>Education &amp; Certifications</h2>
+        </div>
 
-      <div class="cred-grid">
-        <div class="cred-card">
-          <h3>Academic Degrees</h3>
-          <div class="edu-list">
-            <div class="edu-item">
-              <div>
-                <strong>Doctorate of Business Administration (DBA)</strong>
-                <span>London School of Management</span>
+        <div class="cred-grid">
+          <div class="cred-card">
+            <h3>Academic Degrees</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div>
+                  <strong>Doctorate of Business Administration (DBA)</strong>
+                  <span>London School of Management</span>
+                </div>
+                <span class="edu-year">2026 &ndash; Present</span>
               </div>
-              <span class="edu-year">2026 &ndash; Present</span>
-            </div>
-            <div class="edu-item">
-              <div>
-                <strong>MBA &mdash; IT Management (AI)</strong>
-                <span>Amity University Online</span>
+              <div class="edu-item">
+                <div>
+                  <strong>MBA &mdash; IT Management (AI)</strong>
+                  <span>Amity University Online</span>
+                </div>
+                <span class="edu-year">2024 &ndash; 2026</span>
               </div>
-              <span class="edu-year">2024 &ndash; 2026</span>
-            </div>
-            <div class="edu-item">
-              <div>
-                <strong>B.Com (Honours)</strong>
-                <span>University of Delhi (DU SOL)</span>
+              <div class="edu-item">
+                <div>
+                  <strong>B.Com (Honours)</strong>
+                  <span>University of Delhi (DU SOL)</span>
+                </div>
+                <span class="edu-year">2021 &ndash; 2025</span>
               </div>
-              <span class="edu-year">2021 &ndash; 2025</span>
-            </div>
-            <div class="edu-item">
-              <div>
-                <strong>BBA &mdash; Marketing</strong>
-                <span>S.D. C.M.S</span>
+              <div class="edu-item">
+                <div>
+                  <strong>BBA &mdash; Marketing</strong>
+                  <span>S.D. C.M.S</span>
+                </div>
+                <span class="edu-year">2021 &ndash; 2024</span>
               </div>
-              <span class="edu-year">2021 &ndash; 2024</span>
             </div>
           </div>
-        </div>
 
-        <div class="cred-card">
-          <h3>Certifications &amp; Technical Diplomas</h3>
-          <ul class="cert-list">
-            <li><strong>Career Essentials in Business Analysis</strong> &mdash; Microsoft &amp; LinkedIn Learning</li>
-            <li><strong>Diploma in Data Analytics (6 Months)</strong> &mdash; Python, Django, Power BI, Excel, SQL</li>
-            <li><strong>Generative AI: Foundations to Advanced</strong> &mdash; Tutedude (In Progress)</li>
-            <li><strong>Advanced Diploma in IT (ADIT &mdash; 15 Months)</strong> &mdash; ITCE</li>
-          </ul>
+          <div class="cred-card">
+            <h3>Certifications &amp; Technical Diplomas</h3>
+            <ul class="cert-list">
+              <li>
+                <strong>Career Essentials in Business Analysis</strong>
+                <span>Microsoft &amp; LinkedIn Learning</span>
+              </li>
+              <li>
+                <strong>Diploma in Data Analytics (6 Months)</strong>
+                <span>Python, Django, Power BI, Excel, SQL</span>
+              </li>
+              <li>
+                <strong>Generative AI: Foundations to Advanced</strong>
+                <span>Tutedude (In Progress)</span>
+              </li>
+              <li>
+                <strong>Advanced Diploma in IT (ADIT &mdash; 15 Months)</strong>
+                <span>ITCE</span>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact CTA -->
-    <section class="section container" id="contact">
-      <div class="contact-card">
-        <div>
-          <span class="eyebrow">LET&rsquo;S BUILD</span>
-          <h2>Need a Forward Deployed Engineer who owns business outcomes and code?</h2>
-          <p>Available for global Forward Deployed Engineer, AI Solutions Engineer, and Technical Product roles.</p>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:akshat.jindal.business@gmail.com" class="btn btn-primary">Email Akshat</a>
-          <button class="btn btn-secondary" id="copyEmailBtn" type="button">Copy Email</button>
-          <a href="https://www.linkedin.com/in/baakshatjindal/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
-          <a href="https://github.com/BA-AkshatJindal" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+    <!-- Executive CTA -->
+    <section class="band" id="contact">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-text">
+            <span class="mono-label">DIRECT CONTACT</span>
+            <h2>Looking for a Forward Deployed Engineer who owns business ROI and working code?</h2>
+            <p>Open to international remote roles and global relocation across US, UK, EU, and GCC markets.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="mailto:akshat.jindal.business@gmail.com" class="btn btn-primary">Email Akshat</a>
+            <button class="btn btn-secondary" id="copyEmailBtn" type="button">Copy Email</button>
+            <a href="https://www.linkedin.com/in/baakshatjindal/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+            <a href="https://github.com/BA-AkshatJindal" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer container">
-    <span>&copy; <span id="yearNow"></span> Akshat Jindal &bull; Delhi NCR, India (Open to Global Relocation &amp; Remote)</span>
-    <span>Built for clarity, speed, and real business impact.</span>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="yearNow"></span> Akshat Jindal &bull; Delhi NCR, India</span>
+      <span>Forward Deployed Engineer &bull; Business + Product + LLM Systems</span>
+    </div>
   </footer>
 
-  <!-- Case Study Detail Modal -->
+  <!-- Case Study Slide-Over / Modal -->
   <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-dialog">
       <div class="modal-header">
