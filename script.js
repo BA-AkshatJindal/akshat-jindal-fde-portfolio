@@ -7,70 +7,78 @@ const ICONS = {
 
 function getTechIcon(tag) {
   const t = tag.toLowerCase();
-  const wrap = (body, color = "currentColor") =>
+  const solid = (path, color) =>
+    `<svg class="t-ico" style="color:${color}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${path}</svg>`;
+  const stroke = (body, color) =>
     `<svg class="t-ico" style="color:${color}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 
   if (t.includes("python")) {
-    return wrap(`<path d="M12 2c-2.5 0-4 1.2-4 3.5V8h4v1H6.5C4.5 9 3 10.6 3 13s1.4 4 3.5 4H8v-2.2c0-1.6 1.3-2.8 3-2.8h4c1.7 0 3-1.2 3-2.8V5.5C18 3.2 16.5 2 12 2z"/><circle cx="10.2" cy="5.2" r="0.8" fill="currentColor"/><path d="M12 22c2.5 0 4-1.2 4-3.5V16h-4v-1h5.5c2 0 3.5-1.6 3.5-4s-1.4-4-3.5-4H16v2.2c0 1.6-1.3 2.8-3 2.8H9c-1.7 0-3 1.2-3 2.8v3.7C6 20.8 7.5 22 12 22z"/>`, "#3b82f6");
+    return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="#3776AB" d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8V6h4v.8H6.3S3 6.4 3 11s2.9 4.5 2.9 4.5h1.7v-2.1s-.1-2.9 2.8-2.9h4.8s2.7 0 2.7-2.6V4.7S18.3 2 11.9 2zm-1.6 1.5a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/><path fill="#FFD43B" d="M12.1 22c4.1 0 3.8-1.8 3.8-1.8V18h-4v-.8h5.8S21 17.6 21 13s-2.9-4.5-2.9-4.5h-1.7v2.1s.1 2.9-2.8 2.9H8.8s-2.7 0-2.7 2.6v3.2S5.7 22 12.1 22zm1.6-1.5a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>`;
   }
   if (t.includes("react")) {
-    return wrap(`<circle cx="12" cy="12" r="2.1" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/>`, "#06b6d4");
+    return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="#0EA5E9"/><g fill="none" stroke="#0EA5E9" stroke-width="1.5"><ellipse cx="12" cy="12" rx="10" ry="4.1"/><ellipse cx="12" cy="12" rx="10" ry="4.1" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.1" transform="rotate(120 12 12)"/></g></svg>`;
   }
   if (t.includes(".net") || t.includes("microsoft")) {
-    return wrap(`<rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/>`, "#7c3aed");
+    return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#512BD4"/><path d="M5.5 16V8h1.6l3.2 5.4V8h1.5v8h-1.6L7 10.6V16H5.5zm8.2 0V8h4.8v1.4h-3.2v1.9h2.9v1.3h-2.9v2h3.3V16h-4.9z" fill="#fff"/></svg>`;
   }
   if (t.includes("rust")) {
-    return wrap(`<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/>`, "#ea580c");
+    return stroke(`<circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/>`, "#ea580c");
   }
   if (t.includes("node")) {
-    return wrap(`<polygon points="12 2 20 7 20 17 12 22 4 17 4 7"/><path d="M9.5 14.5v-5l5 5v-5"/>`, "#16a34a");
+    return solid(`<path d="M12 1.8L3 7v10l9 5.2 9-5.2V7l-9-5.2zm0 2.5l6.8 3.9v7.6L12 19.7l-6.8-3.9V8.2L12 4.3z"/><path d="M9.5 15.2V8.8l5 6.4V8.8" fill="none" stroke="currentColor" stroke-width="1.6"/>`, "#16a34a");
   }
   if (t.includes("openai")) {
-    return wrap(`<circle cx="12" cy="12" r="4"/><path d="M12 3a5 5 0 0 1 4.5 2.8M20.5 9a5 5 0 0 1 0 6M16.5 18.2A5 5 0 0 1 12 21M7.5 18.2A5 5 0 0 1 3.5 15M3.5 9A5 5 0 0 1 7.5 5.8"/>`, "#10b981");
+    return solid(`<path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07zm-9.02 12.61a4.47 4.47 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.8.8 0 0 0 .4-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.5 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.54-3.01l.14.08 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.83 2.79a4.5 4.5 0 0 1-6.14-1.64zm-1.26-10.4a4.47 4.47 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79a4.5 4.5 0 0 1-1.65-6.11zm16.6 3.85-5.83-3.37 2.02-1.16a.08.08 0 0 1 .07 0l4.83 2.79a4.5 4.5 0 0 1-.68 8.12v-5.7a.79.79 0 0 0-.41-.68zm2.01-3.02-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.4 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.68zM8.31 12.86 6.29 11.7a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08L8.7 5.46a.8.8 0 0 0-.39.68zm1.1-2.37 2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/>`, "#10a37f");
   }
   if (t.includes("gemini") || t.includes("flux")) {
-    return wrap(`<path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/>`, "#6366f1");
+    return solid(`<path d="M12 1.5C12.7 7.6 16.4 11.3 22.5 12c-6.1.7-9.8 4.4-10.5 10.5C11.3 16.4 7.6 12.7 1.5 12 7.6 11.3 11.3 7.6 12 1.5z"/>`, "#4f46e5");
   }
   if (t.includes("claude") || t.includes("llm")) {
-    return wrap(`<path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/>`, "#d97706");
+    return solid(`<path d="M12 2l1.4 6.6L19.5 5l-3.6 5.6L22 12l-6.1 1.4L19.5 19l-6.1-3.6L12 22l-1.4-6.6L4.5 19l3.6-5.6L2 12l6.1-1.4L4.5 5l6.1 3.6z"/>`, "#d97706");
   }
-  if (t.includes("azure") || t.includes("cloud")) {
-    return wrap(`<path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>`, "#0284c7");
+  if (t.includes("azure")) {
+    return solid(`<path d="M13.05 3.2L6.6 18.8h4.2l1.4-3.7h4.9l1.2 3.7H22L15.4 3.2h-2.35zm-.2 9.4 1.6-4.5 1.6 4.5h-3.2zM2 18.8h3.7l4.7-11.2L8.7 5.5 2 18.8z"/>`, "#0078d4");
+  }
+  if (t.includes("cloud")) {
+    return solid(`<path d="M19.4 11.1A5.5 5.5 0 0 0 8.8 9.2 4.5 4.5 0 0 0 4.5 18h14.4a3.6 3.6 0 0 0 .5-6.9z"/>`, "#f38020");
   }
   if (t.includes("semantic") || t.includes("rag") || t.includes("json")) {
-    return wrap(`<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M10 7h5v7M14 17H9v-7"/>`, "#8b5cf6");
+    return stroke(`<rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.5"/><rect x="14" y="14" width="6.5" height="6.5" rx="1.5"/><path d="M10 6.8h5.2v7.2M14 17.2H8.8V10"/>`, "#8b5cf6");
   }
   if (t.includes("sql")) {
-    return wrap(`<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>`, "#0ea5e9");
+    return stroke(`<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>`, "#0284c7");
   }
   if (t.includes("power bi") || t.includes("analytics")) {
-    return wrap(`<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>`, "#eab308");
+    return solid(`<rect x="15" y="3" width="5" height="18" rx="1.2"/><rect x="9.5" y="8" width="5" height="13" rx="1.2" opacity=".82"/><rect x="4" y="13" width="5" height="8" rx="1.2" opacity=".65"/>`, "#e0a100");
   }
   if (t.includes("playwright")) {
-    return wrap(`<path d="M2 7c3-2 7-2 10 0v9c-3 2-7 2-10 0V7z"/><path d="M12 7c3-2 7-2 10 0v9c-3 2-7 2-10 0V7z"/>`, "#16a34a");
+    return solid(`<path d="M2 5.5C5.2 3.8 8.8 3.8 11.5 5.5v8.2c-2.7 1.8-6.3 1.8-9.5 0V5.5zm4.5 4.1c1 0 1.8-.5 2-1.1h-4c.2.6 1 1.1 2 1.1zm6-3.1c2.7-1.7 6.3-1.7 9.5 0v8.2c-3.2 1.8-6.8 1.8-9.5 0V6.5zm4.8 4.1c1 0 1.8-.5 2-1.1h-4c.2.6 1 1.1 2 1.1z"/>`, "#2ead33");
   }
   if (t.includes("github")) {
-    return wrap(`<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 6h7M6 8.5V16a2 2 0 0 0 2 2h7.5"/>`, "#2563eb");
+    return solid(`<path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>`, "#2563eb");
+  }
+  if (t.includes("linkedin")) {
+    return solid(`<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>`, "#0a66c2");
   }
   if (t.includes("stt") || t.includes("tts") || t.includes("voice")) {
-    return wrap(`<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/>`, "#ec4899");
+    return stroke(`<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/>`, "#ec4899");
   }
-  if (t.includes("chatbot") || t.includes("linkedin")) {
-    return wrap(`<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>`, "#0284c7");
+  if (t.includes("chatbot")) {
+    return stroke(`<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>`, "#0284c7");
   }
   if (t.includes("qr")) {
-    return wrap(`<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M20 14v6h-6"/>`, "#0f766e");
+    return stroke(`<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M20 14v6h-6"/>`, "#0f766e");
   }
   if (t.includes("craft card") || t.includes("illustrator")) {
-    return wrap(`<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>`, "#f97316");
+    return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#330000"/><path d="M10.5 14.5H7.9l-.6 2H5.6L8.4 7.5h1.8l2.8 9h-1.8l-.7-2zm-2.2-1.4h1.8l-.9-3.2-.9 3.2zm7.9-4.1c.6 0 1 .4 1 1s-.4 1-1 1-1-.4-1-1 .4-1 1-1zm-.8 3h1.6v4.5h-1.6V12z" fill="#FF9A00"/></svg>`;
   }
   if (t.includes("scheduler")) {
-    return wrap(`<circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/>`, "#64748b");
+    return stroke(`<circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/>`, "#0078d4");
   }
   if (t.includes("url")) {
-    return wrap(`<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>`, "#2563eb");
+    return stroke(`<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>`, "#2563eb");
   }
-  return wrap(`<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>`, "#64748b");
+  return stroke(`<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>`, "#64748b");
 }
 
 const WORK_PROJECTS = [
@@ -438,11 +446,15 @@ function initSite() {
     lightboxCaption.textContent = caption || "";
     lightboxModal.classList.add("open");
     lightboxModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
   }
 
   function closeLightbox() {
     lightboxModal.classList.remove("open");
     lightboxModal.setAttribute("aria-hidden", "true");
+    if (!modal.classList.contains("open")) {
+      document.body.style.overflow = "";
+    }
   }
 
   document.addEventListener("click", (e) => {
@@ -500,6 +512,11 @@ function initSite() {
   function openModal(id) {
     const p = allProjects.find((x) => x.id === id);
     if (!p) return;
+    const hasMedia = p.gallery && p.gallery.length > 0;
+    const dialog = modal.querySelector(".modal-dialog");
+    dialog.classList.toggle("modal-has-media", Boolean(hasMedia));
+    dialog.classList.toggle("modal-text-only", !hasMedia);
+
     modalCategory.textContent = `${p.badge} • ${p.outcomePill}`;
     modalTitle.textContent = p.title;
     modalSubtitle.textContent = p.org;
@@ -512,26 +529,6 @@ function initSite() {
       .map((s, idx) => `<div class="step-row"><span class="step-num">0${idx + 1}</span><span>${s}</span></div>`)
       .join("");
 
-    const visualHtml =
-      p.gallery && p.gallery.length > 0
-        ? `
-          <div class="gallery-wrap">
-            <div class="gallery-head">
-              <div class="gallery-tabs">
-                ${p.gallery
-                  .map((g, i) => `<button class="c-tab ${i === 0 ? "active" : ""}" type="button" data-gallery-src="${g.src}" data-gallery-label="${p.title} — ${g.label}">${g.label}</button>`)
-                  .join("")}
-              </div>
-              <button class="zoom-btn" type="button" data-zoom-current="${p.id}">
-                ${ICONS.zoom}
-                <span>Full View</span>
-              </button>
-            </div>
-            <img class="gallery-img" src="${p.gallery[0].src}" alt="${p.title} — ${p.gallery[0].label}" data-zoom-img="${p.title} — ${p.gallery[0].label}" />
-          </div>
-        `
-        : buildArchitectureFlow(p);
-
     const repoLinks = (p.links || [])
       .map(
         (l) => `
@@ -543,41 +540,102 @@ function initSite() {
       )
       .join("");
 
-    modalBody.innerHTML = `
-      ${visualHtml}
-      <div class="modal-kpi-row">${kpiHtml}</div>
-      <div class="modal-two-col">
-        <div class="modal-problem">
-          <h4>Business Problem</h4>
-          <p>${p.problem}</p>
+    if (hasMedia) {
+      const visualHtml = `
+        <div class="gallery-wrap">
+          <div class="gallery-head">
+            <div class="gallery-tabs">
+              ${p.gallery
+                .map((g, i) => `<button class="c-tab ${i === 0 ? "active" : ""}" type="button" data-gallery-src="${g.src}" data-gallery-label="${p.title} — ${g.label}">${g.label}</button>`)
+                .join("")}
+            </div>
+            <button class="zoom-btn" type="button" data-zoom-current="${p.id}">
+              ${ICONS.zoom}
+              <span>Full View</span>
+            </button>
+          </div>
+          <img class="gallery-img" src="${p.gallery[0].src}" alt="${p.title} — ${p.gallery[0].label}" data-zoom-img="${p.title} — ${p.gallery[0].label}" />
         </div>
-        <div class="modal-outcome">
-          <h4>Business Outcome</h4>
-          <p>${p.businessImpact}</p>
+      `;
+
+      modalBody.innerHTML = `
+        <div class="modal-split modal-split-media">
+          <div class="modal-col">
+            ${visualHtml}
+            <div class="modal-kpi-row">${kpiHtml}</div>
+            ${repoLinks ? `<div class="card-actions" style="padding-top:0">${repoLinks}</div>` : ""}
+          </div>
+          <div class="modal-col">
+            <div class="modal-two-col">
+              <div class="modal-problem">
+                <h4>Business Problem</h4>
+                <p>${p.problem}</p>
+              </div>
+              <div class="modal-outcome">
+                <h4>Business Outcome</h4>
+                <p>${p.businessImpact}</p>
+              </div>
+            </div>
+            <div class="modal-box">
+              <h4>How I Built &amp; Delivered It</h4>
+              <div class="step-list">${stepsHtml}</div>
+            </div>
+            <div class="modal-box">
+              <h4>Real Users &amp; Human Impact</h4>
+              <p><strong>Real Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
+            </div>
+            <div class="modal-box">
+              <h4>Verified Tech Stack</h4>
+              <div class="stack-row" style="margin-top:6px">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="modal-box">
-        <h4>How I Built &amp; Delivered It</h4>
-        <div class="step-list">${stepsHtml}</div>
-      </div>
-      <div class="modal-box">
-        <h4>Real Users &amp; Human Impact</h4>
-        <p><strong>Real Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
-      </div>
-      <div class="modal-box">
-        <h4>Verified Tech Stack</h4>
-        <div class="stack-row" style="margin-top:8px">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
-      </div>
-      ${repoLinks ? `<div class="card-actions">${repoLinks}</div>` : ""}
-    `;
+      `;
+    } else {
+      modalBody.innerHTML = `
+        <div class="modal-split modal-split-balanced">
+          <div class="modal-col">
+            ${buildArchitectureFlow(p)}
+            <div class="modal-kpi-row">${kpiHtml}</div>
+            <div class="modal-problem">
+              <h4>Business Problem</h4>
+              <p>${p.problem}</p>
+            </div>
+            <div class="modal-outcome">
+              <h4>Business Outcome</h4>
+              <p>${p.businessImpact}</p>
+            </div>
+          </div>
+          <div class="modal-col">
+            <div class="modal-box">
+              <h4>How I Built &amp; Delivered It</h4>
+              <div class="step-list">${stepsHtml}</div>
+            </div>
+            <div class="modal-box">
+              <h4>Real Users &amp; Human Impact</h4>
+              <p><strong>Real Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
+            </div>
+            <div class="modal-box">
+              <h4>Verified Tech Stack</h4>
+              <div class="stack-row" style="margin-top:6px">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
+            </div>
+            ${repoLinks ? `<div class="card-actions" style="padding-top:0">${repoLinks}</div>` : ""}
+          </div>
+        </div>
+      `;
+    }
 
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
   }
 
   function closeModal() {
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
+    if (!lightboxModal.classList.contains("open")) {
+      document.body.style.overflow = "";
+    }
   }
 
   document.addEventListener("click", (e) => {
@@ -644,6 +702,36 @@ function initSite() {
   }
   wireCopy("copyEmailTop");
   wireCopy("copyEmailBtn");
+
+  // Simultaneously open PDF in a new tab AND trigger automatic save-to-device download
+  document.querySelectorAll("[data-download-pdf]").forEach((link) => {
+    link.addEventListener("click", async (e) => {
+      e.preventDefault();
+      const url = link.getAttribute("href");
+      const filename = link.getAttribute("data-download-pdf") || "document.pdf";
+      window.open(url, "_blank", "noopener");
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error("Download fetch failed");
+        const blob = await res.blob();
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = blobUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 2500);
+      } catch {
+        const fallback = document.createElement("a");
+        fallback.href = url;
+        fallback.download = filename;
+        document.body.appendChild(fallback);
+        fallback.click();
+        fallback.remove();
+      }
+    });
+  });
 
   document.getElementById("yearNow").textContent = new Date().getFullYear();
 }
