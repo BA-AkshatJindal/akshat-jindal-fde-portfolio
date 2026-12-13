@@ -476,14 +476,144 @@ body {
 }
 
 .visual-img-wrap {
+  --hero-card: #ffffff;
+  --hero-stroke: #1e293b;
+  --hero-muted: #94a3b8;
+  --hero-text: #0f172a;
   background: #f5f0e6;
+  color: #334155;
   border-bottom: 1px solid var(--border);
+  overflow: hidden;
 }
 
+[data-theme="dark"] .visual-img-wrap {
+  --hero-card: #162033;
+  --hero-stroke: #64748b;
+  --hero-muted: #475569;
+  --hero-text: #f8fafc;
+  background: #0d1320;
+  color: #cbd5e1;
+}
+
+.hero-svg,
 .hero-art {
   width: 100%;
   height: auto;
   display: block;
+}
+
+.wire-flow {
+  animation: wireDash 1.4s linear infinite;
+}
+
+@keyframes wireDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.orbit-cw {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spinCW 24s linear infinite;
+}
+
+.orbit-ccw {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spinCCW 20s linear infinite;
+}
+
+@keyframes spinCW {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinCCW {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.core-breathe {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: coreScale 4s ease-in-out infinite;
+}
+
+@keyframes coreScale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+
+.stage-float-a {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.stage-float-b {
+  animation: floatSlow 5.5s ease-in-out -2.5s infinite;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+.node-pulse {
+  animation: nodeBeat 2.8s ease-in-out infinite;
+}
+
+.node-pulse.delay-1 { animation-delay: 0.8s; }
+.node-pulse.delay-2 { animation-delay: 1.6s; }
+
+@keyframes nodeBeat {
+  0%, 100% { opacity: 0.75; }
+  50% { opacity: 1; filter: drop-shadow(0 0 4px rgba(29, 78, 216, 0.55)); }
+}
+
+.anim-bar {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: barEqualize 3.2s ease-in-out infinite;
+}
+.anim-bar.b2 { animation-delay: 0.5s; }
+.anim-bar.b3 { animation-delay: 1.1s; }
+.anim-bar.b4 { animation-delay: 1.7s; }
+
+@keyframes barEqualize {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.84); }
+}
+
+.code-anim {
+  animation: codeShimmer 2.6s ease-in-out infinite;
+}
+.code-anim.c2 { animation-delay: 0.6s; }
+.code-anim.c3 { animation-delay: 1.2s; }
+
+@keyframes codeShimmer {
+  0%, 100% { opacity: 0.95; }
+  50% { opacity: 0.45; }
+}
+
+.trend-draw {
+  stroke-dasharray: 120;
+  animation: drawLine 4s ease-in-out infinite;
+}
+
+@keyframes drawLine {
+  0% { stroke-dashoffset: 120; opacity: 0.4; }
+  45%, 85% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: -120; opacity: 0.4; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wire-flow, .orbit-cw, .orbit-ccw, .core-breathe,
+  .stage-float-a, .stage-float-b, .node-pulse, .anim-bar,
+  .code-anim, .trend-draw, .live-dot {
+    animation: none !important;
+  }
 }
 
 .kpi-strip {

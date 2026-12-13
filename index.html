@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <!-- Sticky Navigation -->
@@ -55,14 +55,14 @@
 
           <h1 class="hero-title">Akshat Jindal</h1>
           <p class="hero-tagline">
-            I speak <span class="serif-italic">business P&amp;L</span> with leadership, and ship <span class="accent-text">LLM systems</span> into production.
+            I speak <span class="serif-italic">business outcomes</span> with leadership, and ship <span class="accent-text">LLM systems</span> into production.
           </p>
 
           <!-- Who I Am Card -->
           <div class="who-card">
             <div class="mono-kicker">WHO I AM</div>
             <p>
-              Most people either understand business P&amp;L or write code. <strong>I bridge both.</strong> Coming from a formal business &amp; IT management background (<strong>BBA, B.Com Hons, MBA IT-AI, DBA candidate</strong>) rather than a traditional B.Tech track, I use <strong>OpenAI, Claude Code, and Gemini</strong> to turn messy client problems directly into tested <strong>Python, .NET, React.js, Rust, and Playwright</strong> software.
+              Most people either understand business benefits or write code. <strong>I bridge both.</strong> Coming from a formal business &amp; IT management background (<strong>BBA, B.Com Hons, MBA IT-AI, DBA candidate</strong>) rather than a traditional B.Tech track, I use <strong>OpenAI, Claude Code, and Gemini</strong> to turn messy client problems directly into tested <strong>Python, .NET, React.js, Rust, and Playwright</strong> software.
             </p>
           </div>
 
@@ -109,7 +109,182 @@
               <span class="visual-badge">2.5+ Yrs Delivery</span>
             </div>
             <div class="visual-img-wrap">
-              <img src="assets/hero_illustration.jpg" alt="Editorial illustration connecting business analytics, an AI reasoning core, and production software" class="hero-art" />
+              <svg class="hero-svg" viewBox="0 0 760 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated pipeline connecting business analytics discovery, an AI reasoning core, and production code">
+                <defs>
+                  <pattern id="heroGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1" fill="currentColor" opacity="0.14"/>
+                  </pattern>
+                  <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1d4ed8"/>
+                    <stop offset="100%" stop-color="#0ea5e9"/>
+                  </linearGradient>
+                  <path id="sigPathL1" d="M 228 228 L 278 228 L 278 195 L 316 195"/>
+                  <path id="sigPathL2" d="M 228 258 L 266 258 L 266 210 L 316 210"/>
+                  <path id="sigPathR1" d="M 444 185 L 492 185 L 492 162 L 536 162"/>
+                  <path id="sigPathR2" d="M 444 208 L 502 208 L 502 238 L 536 238"/>
+                </defs>
+
+                <!-- Background texture -->
+                <rect width="760" height="390" fill="url(#heroGrid)" class="svg-grid-tint"/>
+
+                <!-- Circuit connectors (base + animated dashed signal) -->
+                <g class="svg-wires">
+                  <use href="#sigPathL1" stroke="currentColor" stroke-opacity="0.22" stroke-width="2"/>
+                  <use href="#sigPathL1" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 6" class="wire-flow"/>
+                  <use href="#sigPathL2" stroke="currentColor" stroke-opacity="0.22" stroke-width="2"/>
+                  <use href="#sigPathL2" stroke="#eab308" stroke-width="2" stroke-dasharray="5 7" class="wire-flow"/>
+
+                  <use href="#sigPathR1" stroke="currentColor" stroke-opacity="0.22" stroke-width="2"/>
+                  <use href="#sigPathR1" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 6" class="wire-flow"/>
+                  <use href="#sigPathR2" stroke="currentColor" stroke-opacity="0.22" stroke-width="2"/>
+                  <use href="#sigPathR2" stroke="#059669" stroke-width="2" stroke-dasharray="5 7" class="wire-flow"/>
+                </g>
+
+                <!-- Moving data packets along circuit traces -->
+                <circle r="4.5" fill="#1d4ed8">
+                  <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#sigPathL1"/></animateMotion>
+                </circle>
+                <circle r="4" fill="#eab308">
+                  <animateMotion dur="2.8s" begin="0.9s" repeatCount="indefinite"><mpath href="#sigPathL2"/></animateMotion>
+                </circle>
+                <circle r="4.5" fill="#1d4ed8">
+                  <animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite"><mpath href="#sigPathR1"/></animateMotion>
+                </circle>
+                <circle r="4" fill="#10b981">
+                  <animateMotion dur="2.7s" begin="1.4s" repeatCount="indefinite"><mpath href="#sigPathR2"/></animateMotion>
+                </circle>
+
+                <!-- STAGE 1: Isometric Analytics & BPMN Specs (Left) -->
+                <g class="hero-stage stage-float-a">
+                  <!-- Isometric Floor Sheet -->
+                  <polygon points="48,242 158,184 252,232 142,290" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="2"/>
+                  <!-- BPMN blocks on isometric plane -->
+                  <polygon points="104,234 142,214 166,226 128,246" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+                  <polygon points="142,254 180,234 204,246 166,266" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+                  <line x1="145" y1="236" x2="160" y2="244" stroke="var(--hero-stroke)" stroke-width="1.6"/>
+
+                  <!-- Isometric Raised Screen Card (Analytics Bars) -->
+                  <polygon points="56,144 164,88 164,178 56,234" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="2"/>
+                  <polygon points="56,144 164,88 164,102 56,158" fill="#1e293b"/>
+                  <!-- Animated rising metric bars -->
+                  <g transform="skewY(-27.4) translate(0, 178)">
+                    <rect x="72" y="18" width="11" height="44" rx="2" fill="#0ea5e9" class="anim-bar b1"/>
+                    <rect x="89" y="8" width="11" height="54" rx="2" fill="#1d4ed8" class="anim-bar b2"/>
+                    <rect x="106" y="24" width="11" height="38" rx="2" fill="#10b981" class="anim-bar b3"/>
+                    <rect x="123" y="2" width="11" height="60" rx="2" fill="#eab308" class="anim-bar b4"/>
+                    <rect x="140" y="14" width="11" height="48" rx="2" fill="#1d4ed8" class="anim-bar b2"/>
+                  </g>
+
+                  <!-- Top Floating Spec Mini-Card -->
+                  <g class="stage-float-b">
+                    <rect x="156" y="96" width="66" height="44" rx="6" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="1.8"/>
+                    <rect x="164" y="105" width="24" height="5" rx="2" fill="#1d4ed8"/>
+                    <rect x="164" y="115" width="48" height="4" rx="2" fill="var(--hero-muted)" opacity="0.55"/>
+                    <rect x="164" y="124" width="38" height="4" rx="2" fill="#eab308"/>
+                  </g>
+                </g>
+
+                <!-- STAGE 2: Hexagonal AI Reasoning Lattice (Center) -->
+                <g transform="translate(380, 194)">
+                  <!-- Outer neural node spokes -->
+                  <g class="neural-spokes" stroke="var(--hero-stroke)" stroke-width="1.5" opacity="0.72">
+                    <line x1="0" y1="0" x2="-68" y2="-66"/>
+                    <line x1="0" y1="0" x2="68" y2="-66"/>
+                    <line x1="0" y1="0" x2="-74" y2="54"/>
+                    <line x1="0" y1="0" x2="72" y2="58"/>
+                    <line x1="0" y1="0" x2="0" y2="-88"/>
+                    <line x1="0" y1="0" x2="0" y2="86"/>
+                  </g>
+
+                  <!-- Counter-rotating orbital ellipses -->
+                  <g class="orbit-cw">
+                    <ellipse cx="0" cy="0" rx="76" ry="30" transform="rotate(28)" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+                    <circle cx="68" cy="36" r="4" fill="#1d4ed8"/>
+                  </g>
+                  <g class="orbit-ccw">
+                    <ellipse cx="0" cy="0" rx="76" ry="30" transform="rotate(-28)" stroke="#eab308" stroke-width="1.6" opacity="0.7"/>
+                    <circle cx="-68" cy="36" r="4" fill="#eab308"/>
+                  </g>
+
+                  <!-- Neural satellite nodes -->
+                  <circle cx="-68" cy="-66" r="6" fill="#1d4ed8" class="node-pulse"/>
+                  <circle cx="68" cy="-66" r="6" fill="#10b981" class="node-pulse delay-1"/>
+                  <circle cx="-74" cy="54" r="5.5" fill="#eab308" class="node-pulse delay-2"/>
+                  <circle cx="72" cy="58" r="5.5" fill="#0ea5e9" class="node-pulse delay-1"/>
+                  <circle cx="0" cy="-88" r="5.5" fill="#eab308" class="node-pulse"/>
+                  <circle cx="0" cy="86" r="5.5" fill="#1d4ed8" class="node-pulse delay-2"/>
+
+                  <!-- Core Hexagonal Lattice -->
+                  <g class="core-breathe">
+                    <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="2.2"/>
+                    <polygon points="0,-54 47,-27 0,0 -47,-27" fill="#1d4ed8" opacity="0.16"/>
+                    <polygon points="47,-27 47,27 0,54 0,0" fill="#eab308" opacity="0.22"/>
+                    <polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="url(#coreGrad)" stroke="var(--hero-stroke)" stroke-width="1.6"/>
+                    <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#fef08a" stroke="#0f172a" stroke-width="1.4"/>
+                  </g>
+                </g>
+
+                <!-- STAGE 3: Production Code Window & Live Telemetry (Right) -->
+                <g class="hero-stage stage-float-b">
+                  <!-- Back Chrome Window -->
+                  <rect x="546" y="72" width="156" height="122" rx="10" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="1.8" opacity="0.88"/>
+                  <!-- Main Production IDE Window -->
+                  <rect x="524" y="90" width="164" height="132" rx="10" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="2"/>
+                  <path d="M524 100 C524 94.5 528.5 90 534 90 H678 C683.5 90 688 94.5 688 100 V112 H524 Z" fill="#1d4ed8"/>
+                  <circle cx="538" cy="101" r="3" fill="#fecaca"/>
+                  <circle cx="548" cy="101" r="3" fill="#fde68a"/>
+                  <circle cx="558" cy="101" r="3" fill="#bbf7d0"/>
+
+                  <!-- Animated Syntax Code Rows -->
+                  <rect x="538" y="124" width="44" height="6" rx="2" fill="#1d4ed8" class="code-anim c1"/>
+                  <rect x="588" y="124" width="58" height="6" rx="2" fill="#eab308" class="code-anim c2"/>
+                  <rect x="548" y="138" width="68" height="6" rx="2" fill="#10b981" class="code-anim c2"/>
+                  <rect x="622" y="138" width="38" height="6" rx="2" fill="var(--hero-muted)" opacity="0.55"/>
+                  <rect x="548" y="152" width="48" height="6" rx="2" fill="#0ea5e9" class="code-anim c3"/>
+                  <rect x="602" y="152" width="62" height="6" rx="2" fill="#1d4ed8" class="code-anim c1"/>
+                  <rect x="538" y="166" width="84" height="6" rx="2" fill="#eab308" class="code-anim c3"/>
+                  <rect x="538" y="180" width="56" height="6" rx="2" fill="#10b981" class="code-anim c1"/>
+
+                  <!-- Rising Arrow Sparkle Above Editor -->
+                  <path d="M626 68 L652 50 L664 58 L692 38" stroke="#10b981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="trend-draw"/>
+                  <polyline points="682 37 693 37 691 48" stroke="#10b981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+                  <!-- Floating Telemetry Sparkline Overlay -->
+                  <g transform="translate(502, 206)">
+                    <g class="stage-float-a">
+                      <rect x="0" y="0" width="88" height="58" rx="8" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="1.8"/>
+                      <polyline points="10,42 26,34 42,38 58,20 76,12" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="trend-draw"/>
+                      <circle cx="76" cy="12" r="3.5" fill="#10b981"/>
+                    </g>
+                  </g>
+
+                  <!-- Right Health Check Card -->
+                  <g transform="translate(612, 214)">
+                    <rect x="0" y="0" width="96" height="56" rx="8" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="1.8"/>
+                    <circle cx="20" cy="28" r="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+                    <polyline points="15 28 19 32 25 24" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="38" y="18" width="44" height="6" rx="2" fill="var(--hero-stroke)"/>
+                    <rect x="38" y="31" width="32" height="5" rx="2" fill="#10b981"/>
+                  </g>
+                </g>
+
+                <!-- Clean Bottom Stage Pills inside Canvas -->
+                <g transform="translate(46, 336)">
+                  <rect x="0" y="0" width="174" height="28" rx="14" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="1.3"/>
+                  <circle cx="16" cy="14" r="4" fill="#1d4ed8"/>
+                  <text x="27" y="18" fill="var(--hero-text)" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="600">01 Discovery &amp; SOPs</text>
+                </g>
+                <g transform="translate(284, 336)">
+                  <rect x="0" y="0" width="192" height="28" rx="14" fill="var(--hero-card)" stroke="#1d4ed8" stroke-width="1.4"/>
+                  <circle cx="16" cy="14" r="4" fill="#eab308"/>
+                  <text x="27" y="18" fill="var(--hero-text)" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="600">02 LLM Reasoning Core</text>
+                </g>
+                <g transform="translate(524, 336)">
+                  <rect x="0" y="0" width="192" height="28" rx="14" fill="var(--hero-card)" stroke="var(--hero-stroke)" stroke-width="1.3"/>
+                  <circle cx="16" cy="14" r="4" fill="#10b981"/>
+                  <text x="27" y="18" fill="var(--hero-text)" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="600">03 Live Production App</text>
+                </g>
+              </svg>
             </div>
             <div class="kpi-strip">
               <div class="kpi-cell">
@@ -435,6 +610,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>
