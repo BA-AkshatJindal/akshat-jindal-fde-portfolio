@@ -1,3 +1,78 @@
+const ICONS = {
+  github: `<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>`,
+  arrow: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>`,
+  zoom: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>`,
+  external: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`
+};
+
+function getTechIcon(tag) {
+  const t = tag.toLowerCase();
+  const wrap = (body, color = "currentColor") =>
+    `<svg class="t-ico" style="color:${color}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+
+  if (t.includes("python")) {
+    return wrap(`<path d="M12 2c-2.5 0-4 1.2-4 3.5V8h4v1H6.5C4.5 9 3 10.6 3 13s1.4 4 3.5 4H8v-2.2c0-1.6 1.3-2.8 3-2.8h4c1.7 0 3-1.2 3-2.8V5.5C18 3.2 16.5 2 12 2z"/><circle cx="10.2" cy="5.2" r="0.8" fill="currentColor"/><path d="M12 22c2.5 0 4-1.2 4-3.5V16h-4v-1h5.5c2 0 3.5-1.6 3.5-4s-1.4-4-3.5-4H16v2.2c0 1.6-1.3 2.8-3 2.8H9c-1.7 0-3 1.2-3 2.8v3.7C6 20.8 7.5 22 12 22z"/>`, "#3b82f6");
+  }
+  if (t.includes("react")) {
+    return wrap(`<circle cx="12" cy="12" r="2.1" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/>`, "#06b6d4");
+  }
+  if (t.includes(".net") || t.includes("microsoft")) {
+    return wrap(`<rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/>`, "#7c3aed");
+  }
+  if (t.includes("rust")) {
+    return wrap(`<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/>`, "#ea580c");
+  }
+  if (t.includes("node")) {
+    return wrap(`<polygon points="12 2 20 7 20 17 12 22 4 17 4 7"/><path d="M9.5 14.5v-5l5 5v-5"/>`, "#16a34a");
+  }
+  if (t.includes("openai")) {
+    return wrap(`<circle cx="12" cy="12" r="4"/><path d="M12 3a5 5 0 0 1 4.5 2.8M20.5 9a5 5 0 0 1 0 6M16.5 18.2A5 5 0 0 1 12 21M7.5 18.2A5 5 0 0 1 3.5 15M3.5 9A5 5 0 0 1 7.5 5.8"/>`, "#10b981");
+  }
+  if (t.includes("gemini") || t.includes("flux")) {
+    return wrap(`<path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/>`, "#6366f1");
+  }
+  if (t.includes("claude") || t.includes("llm")) {
+    return wrap(`<path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/>`, "#d97706");
+  }
+  if (t.includes("azure") || t.includes("cloud")) {
+    return wrap(`<path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>`, "#0284c7");
+  }
+  if (t.includes("semantic") || t.includes("rag") || t.includes("json")) {
+    return wrap(`<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M10 7h5v7M14 17H9v-7"/>`, "#8b5cf6");
+  }
+  if (t.includes("sql")) {
+    return wrap(`<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>`, "#0ea5e9");
+  }
+  if (t.includes("power bi") || t.includes("analytics")) {
+    return wrap(`<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>`, "#eab308");
+  }
+  if (t.includes("playwright")) {
+    return wrap(`<path d="M2 7c3-2 7-2 10 0v9c-3 2-7 2-10 0V7z"/><path d="M12 7c3-2 7-2 10 0v9c-3 2-7 2-10 0V7z"/>`, "#16a34a");
+  }
+  if (t.includes("github")) {
+    return wrap(`<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 6h7M6 8.5V16a2 2 0 0 0 2 2h7.5"/>`, "#2563eb");
+  }
+  if (t.includes("stt") || t.includes("tts") || t.includes("voice")) {
+    return wrap(`<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/>`, "#ec4899");
+  }
+  if (t.includes("chatbot") || t.includes("linkedin")) {
+    return wrap(`<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>`, "#0284c7");
+  }
+  if (t.includes("qr")) {
+    return wrap(`<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M20 14v6h-6"/>`, "#0f766e");
+  }
+  if (t.includes("craft card") || t.includes("illustrator")) {
+    return wrap(`<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>`, "#f97316");
+  }
+  if (t.includes("scheduler")) {
+    return wrap(`<circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/>`, "#64748b");
+  }
+  if (t.includes("url")) {
+    return wrap(`<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>`, "#2563eb");
+  }
+  return wrap(`<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>`, "#64748b");
+}
+
 const WORK_PROJECTS = [
   {
     id: "tiletalk",
@@ -7,6 +82,8 @@ const WORK_PROJECTS = [
     org: "Webority Technologies • Major Tile Brand (like Kajaria)",
     badge: "Python + React + OpenAI/Gemini",
     outcomePill: "100% Automated SOP Scoring",
+    flowLabel: "Call Scoring & Analytics Architecture",
+    flow: ["CRM Call Audio", "Python Transcript -> JSON", "SOP Parameter Matcher", "OpenAI + Gemini 3.5 / 3.0", "Analytics Dashboard & Chatbot"],
     kpis: [
       { val: "100%", label: "Call Audit Coverage" },
       { val: "0", label: "Extra QA Headcount" },
@@ -34,6 +111,8 @@ const WORK_PROJECTS = [
     org: "Webority Technologies • US Healthcare",
     badge: ".NET + React + Azure AI Foundry",
     outcomePill: "~30% Triage Cut",
+    flowLabel: "EHR-to-Claim Triage Architecture",
+    flow: ["EHR / EMR Feeds", ".NET Core APIs", "Azure AI Foundry", "Semantic Kernel", "Priority Billing Queue"],
     kpis: [
       { val: "~30%", label: "Manual Triage Cut" },
       { val: "~20%", label: "Faster Releases" },
@@ -61,10 +140,12 @@ const WORK_PROJECTS = [
     org: "End-to-End Python Automation",
     badge: "Python Automation",
     outcomePill: "Zero Manual Formatting",
+    flowLabel: "Deterministic Bulk Automation Flow",
+    flow: ["Upload URL File", "Python Backend", "Short-Link API", "Bulk QR Render", "Instant Local Download"],
     kpis: [
       { val: "1 Upload", label: "Full Batch Workflow" },
       { val: "0", label: "Runtime AI Agents" },
-      { val: "100%", label: "Human Effort Replaced" }
+      { val: "100%", label: "Manual Effort Replaced" }
     ],
     realUsers: "Non-technical packaging, SKU & marketing ops staff",
     problem:
@@ -88,6 +169,8 @@ const WORK_PROJECTS = [
     org: "Webority Technologies (In Progress)",
     badge: ".NET + Craft Card + MS AI",
     outcomePill: "Automated .ai Output",
+    flowLabel: "Survey-to-Illustrator Pipeline",
+    flow: ["Survey URLs & Images", "Microsoft AI Framework", ".NET + React.js", "Craft Card Library", "Ready .ai File"],
     kpis: [
       { val: "Multi-Section", label: "Text + URLs + Images" },
       { val: "Craft Card", label: "Open-Source .ai Engine" },
@@ -115,6 +198,8 @@ const WORK_PROJECTS = [
     org: "Webority Technologies",
     badge: "Python + STT/TTS + Custom RAG",
     outcomePill: "Real-Time Multi-Language",
+    flowLabel: "Real-Time Voice & RAG Pipeline",
+    flow: ["Live Audio / Chat", "Real-Time STT", "Custom Python RAG", "OpenAI LLM", "Real-Time TTS"],
     kpis: [
       { val: "Real-Time", label: "Live STT & TTS" },
       { val: "Custom RAG", label: "Built From Scratch" },
@@ -144,6 +229,8 @@ const PERSONAL_PROJECTS = [
     org: "Personal R&D • Public GitHub Repo + Desktop OS",
     badge: "Rust + Web + AI Terminal + Cloud",
     outcomePill: "Single .exe FDE OS",
+    flowLabel: "Connected OS, Terminal, Model Vault & Cloud Control",
+    flow: ["Windows ConPTY 4-Split", "Claude Code PTY CLI", "Encrypted Model Vault", "Rust Axum + Jailroot", "Cloudflare Kill-Switch"],
     kpis: [
       { val: "6 Crates", label: "Native Rust Backend" },
       { val: "4-Split", label: "Windows ConPTY Terminal" },
@@ -164,7 +251,8 @@ const PERSONAL_PROJECTS = [
       "Lets AI and developers collaborate inside one cohesive workspace without tool-switching friction.",
     gallery: [
       { label: "ConPTY & Linked Terminal", src: "assets/screenshots/engo_terminal.png" },
-      { label: "Telemetry & Model Vault", src: "assets/screenshots/engo_telemetry.png" }
+      { label: "Telemetry & Sprint Boards", src: "assets/screenshots/engo_telemetry.png" },
+      { label: "AI Model Vault & Cloud", src: "assets/screenshots/engo_vault.png" }
     ],
     links: [
       { label: "GitHub: engo.studio", url: "https://github.com/BA-AkshatJindal/engo.studio" }
@@ -177,6 +265,8 @@ const PERSONAL_PROJECTS = [
     org: "Personal R&D • Public Open-Source Repo",
     badge: "Python + GitHub Actions + Gemini",
     outcomePill: "$0/mo • 99.9% Autonomous",
+    flowLabel: "Twice-Daily Content Automation Pipeline",
+    flow: ["Google & HN Trends", "15-Post Memory Check", "Gemini + 6-Pt Judge", "Carousel / FLUX Visual", "LinkedIn REST Publish"],
     kpis: [
       { val: "$0.00/mo", label: "Free-Tier Stack" },
       { val: "0 min/wk", label: "Manual Review" },
@@ -207,9 +297,11 @@ const PERSONAL_PROJECTS = [
     id: "naukri-job-agents",
     wide: false,
     title: "Naukri / NaukriGulf Auto-Updater & Job-Apply Bots",
-    org: "Personal R&D • Private Automation Repos",
+    org: "Personal R&D • Automation Repos",
     badge: "Playwright + Claude + Runners",
     outcomePill: "India + GCC Automation",
+    flowLabel: "Scheduled Job Discovery & Profile Refresh",
+    flow: ["GitHub Actions / Scheduler", "Playwright Persistent Auth", "Claude JD Scorer", "Retry & Desktop Alerts", "1-Click Human Submit"],
     kpis: [
       { val: "2 Markets", label: "India + GCC / UAE" },
       { val: "Daily", label: "Automated Refreshes" },
@@ -230,82 +322,25 @@ const PERSONAL_PROJECTS = [
       "Saves hours weekly while keeping final submissions targeted and human-approved.",
     gallery: [],
     links: [
-      { label: "Repo: naukri-profile-updater", url: "https://github.com/BA-AkshatJindal/naukri-profile-updater" },
-      { label: "Repo: naukrigulf-profile-updater", url: "https://github.com/BA-AkshatJindal/naukrigulf-profile-updater" }
+      { label: "naukri-profile-updater", url: "https://github.com/BA-AkshatJindal/naukri-profile-updater" },
+      { label: "naukrigulf-profile-updater", url: "https://github.com/BA-AkshatJindal/naukrigulf-profile-updater" }
     ]
   }
 ];
 
-function buildInteractiveConsole(p) {
-  if (p.id === "tiletalk") {
-    return `
-      <div class="mini-console">
-        <div class="console-bar">
-          <span>TileTalk Live SOP Scorer</span>
-          <span>Gemini 3.5 Fallback Ready</span>
-        </div>
-        <div class="console-tabs" id="tiletalkCalls">
-          <button class="c-tab active" type="button" data-call="104">Call #104 (Kajaria Dealer)</button>
-          <button class="c-tab" type="button" data-call="118">Call #118 (Price Objection)</button>
-        </div>
-        <div class="wave-strip" aria-hidden="true">
-          ${Array.from({ length: 18 }, (_, i) => `<i style="--i:${i}"></i>`).join("")}
-        </div>
-        <pre class="console-readout" id="tiletalkOut">[SOP Score: 92/100] {"greeting": true, "sku": "Vitrified 600x1200", "intent": "positive"}</pre>
-      </div>
-    `;
-  }
-  if (p.id === "healthcare-rcm") {
-    return `
-      <div class="mini-console">
-        <div class="console-bar"><span>.NET + Semantic Kernel Triage</span><span>Azure AI Foundry</span></div>
-        <pre class="console-readout">[EHR Sync]   Claims Ingested -> 100% Validated
-[AI Agent]   Denial Risk Flagged BEFORE Submission
-[Outcome]    ~30% Manual Triage Eliminated</pre>
-      </div>
-    `;
-  }
-  if (p.id === "qr-label-studio") {
-    return `
-      <div class="mini-console">
-        <div class="console-bar"><span>Python Bulk Engine (No AI Agents)</span><span>Instant Export</span></div>
-        <div class="qr-flex">
-          <svg class="qr-mini" viewBox="0 0 21 21" aria-label="QR Code sample">
-            <rect width="21" height="21" fill="#fff"/>
-            <path d="M1,1 h7 v7 h-7 z M2,2 v5 h5 v-5 z M3,3 h3 v3 h-3 z M13,1 h7 v7 h-7 z M14,2 v5 h5 v-5 z M15,3 h3 v3 h-3 z M1,13 h7 v7 h-7 z M2,14 v5 h5 v-5 z M3,15 h3 v3 h-3 z M9,2 h2 v2 h-2 z M10,6 h2 v3 h-2 z M9,10 h4 v2 h-4 z M14,11 h3 v2 h-3 z M11,14 h3 v3 h-3 z M16,15 h4 v4 h-4 z" fill="#0f172a"/>
-          </svg>
-          <div>
-            <div class="console-tabs" id="qrBatchTabs">
-              <button class="c-tab active" type="button" data-batch="500">500 URLs</button>
-              <button class="c-tab" type="button" data-batch="2500">2,500 URLs</button>
-            </div>
-            <pre class="console-readout" id="qrOut" style="margin-top:6px">500 URLs -> Shortened -> 500 QRs saved in 4.2s</pre>
-          </div>
-        </div>
-      </div>
-    `;
-  }
-  if (p.id === "survey-illustrator") {
-    return `
-      <div class="mini-console">
-        <div class="console-bar"><span>.NET + Craft Card + MS AI</span><span>In Progress</span></div>
-        <div class="console-tabs" id="surveyToggle">
-          <button class="c-tab active" type="button" data-view="in">1. Raw Survey</button>
-          <button class="c-tab" type="button" data-view="out">2. Ready .ai File</button>
-        </div>
-        <pre class="console-readout" id="surveyOut">{"sections": 4, "urls": 2, "images": ["spec.png", "site.png"]}</pre>
-      </div>
-    `;
-  }
+function buildArchitectureFlow(p) {
+  const stepsHtml = p.flow
+    .map((node, i) => {
+      const cls = i === Math.floor(p.flow.length / 2) ? "arch-step arch-core" : "arch-step";
+      const arrow = i < p.flow.length - 1 ? `<span class="arch-arrow">&rarr;</span>` : "";
+      return `<span class="${cls}">${node}</span>${arrow}`;
+    })
+    .join("");
+
   return `
-    <div class="mini-console">
-      <div class="console-bar"><span>Python STT/TTS + Custom RAG</span><span>Multi-Language</span></div>
-      <div class="console-tabs" id="langTabs">
-        <button class="c-tab active" type="button" data-lang="en">English</button>
-        <button class="c-tab" type="button" data-lang="hi">Hindi / Hinglish</button>
-      </div>
-      <pre class="console-readout" id="langOut">[STT] "Where is my warranty replacement?"
-[RAG] Policy Doc #14 -> Ships in 48 hrs.</pre>
+    <div class="arch-strip">
+      <div class="arch-label">${p.flowLabel}</div>
+      <div class="arch-flow">${stepsHtml}</div>
     </div>
   `;
 }
@@ -318,13 +353,16 @@ function renderWorkCard(p) {
         <span class="tag-outcome">${p.outcomePill}</span>
       </div>
       <h3>${p.title}</h3>
-      ${buildInteractiveConsole(p)}
+      ${buildArchitectureFlow(p)}
       <p class="fact-line"><strong>Real Users:</strong> ${p.realUsers}</p>
       <p class="fact-line"><strong>Problem:</strong> ${p.problem}</p>
       <p class="fact-line"><strong>Outcome:</strong> ${p.businessImpact}</p>
-      <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${s}</span>`).join("")}</div>
+      <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
       <div class="card-actions">
-        <button class="btn btn-primary btn-sm" type="button" data-open-modal="${p.id}">Open Case Study &rarr;</button>
+        <button class="btn btn-primary btn-sm" type="button" data-open-modal="${p.id}">
+          <span>Open Case Study</span>
+          ${ICONS.arrow}
+        </button>
       </div>
     </article>
   `;
@@ -335,25 +373,31 @@ function renderPersonalCard(p) {
   const visualHtml = hasGallery
     ? `
       <div class="gallery-wrap">
-        <div class="console-tabs">
-          ${p.gallery
-            .map((g, i) => `<button class="c-tab ${i === 0 ? "active" : ""}" type="button" data-gallery-src="${g.src}">${g.label}</button>`)
-            .join("")}
+        <div class="gallery-head">
+          <div class="gallery-tabs">
+            ${p.gallery
+              .map((g, i) => `<button class="c-tab ${i === 0 ? "active" : ""}" type="button" data-gallery-src="${g.src}" data-gallery-label="${p.title} — ${g.label}">${g.label}</button>`)
+              .join("")}
+          </div>
+          <button class="zoom-btn" type="button" data-zoom-current="${p.id}">
+            ${ICONS.zoom}
+            <span>Full View</span>
+          </button>
         </div>
-        <img class="gallery-img" src="${p.gallery[0].src}" alt="${p.title} screenshot" loading="lazy" />
+        <img class="gallery-img" src="${p.gallery[0].src}" alt="${p.title} — ${p.gallery[0].label}" data-zoom-img="${p.title} — ${p.gallery[0].label}" loading="lazy" />
       </div>
     `
-    : `
-      <div class="mini-console">
-        <div class="console-bar"><span>Playwright + Claude Agent Pipeline</span><span>Verified Repos</span></div>
-        <pre class="console-readout">[Runner] Naukri + NaukriGulf Session: ACTIVE
-[Claude] 18 roles scored -> 5 top matches (&gt;88% fit)
-[Safety] Paused for 1-click human submit</pre>
-      </div>
-    `;
+    : buildArchitectureFlow(p);
 
   const repoButtons = (p.links || [])
-    .map((l) => `<a href="${l.url}" target="_blank" rel="noopener" class="btn btn-dark-outline btn-sm">${l.label} &nearr;</a>`)
+    .map(
+      (l) => `
+      <a href="${l.url}" target="_blank" rel="noopener" class="btn btn-dark-outline btn-sm">
+        ${ICONS.github}
+        <span>${l.label}</span>
+        ${ICONS.external}
+      </a>`
+    )
     .join("");
 
   return `
@@ -366,71 +410,16 @@ function renderPersonalCard(p) {
       ${visualHtml}
       <p class="fact-line"><strong>Real Users:</strong> ${p.realUsers}</p>
       <p class="fact-line"><strong>Outcome:</strong> ${p.businessImpact}</p>
-      <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${s}</span>`).join("")}</div>
+      <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
       <div class="card-actions">
-        <button class="btn btn-primary btn-sm" type="button" data-open-modal="${p.id}">Architecture &amp; Details &rarr;</button>
+        <button class="btn btn-primary btn-sm" type="button" data-open-modal="${p.id}">
+          <span>Architecture &amp; Details</span>
+          ${ICONS.arrow}
+        </button>
         ${repoButtons}
       </div>
     </article>
   `;
-}
-
-function wireInteractiveConsoles() {
-  const tileCalls = document.getElementById("tiletalkCalls");
-  if (tileCalls) {
-    tileCalls.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-call]");
-      if (!btn) return;
-      tileCalls.querySelectorAll(".c-tab").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      const is104 = btn.getAttribute("data-call") === "104";
-      document.getElementById("tiletalkOut").textContent = is104
-        ? `[SOP Score: 92/100] {"greeting": true, "sku": "Vitrified 600x1200", "intent": "positive"}`
-        : `[SOP Score: 78/100] {"objection": "price_gap", "coach_flag": "missed_warranty_pitch"}`;
-    });
-  }
-
-  const qrTabs = document.getElementById("qrBatchTabs");
-  if (qrTabs) {
-    qrTabs.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-batch]");
-      if (!btn) return;
-      qrTabs.querySelectorAll(".c-tab").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById("qrOut").textContent =
-        btn.getAttribute("data-batch") === "500"
-          ? "500 URLs -> Shortened -> 500 QRs saved in 4.2s"
-          : "2,500 URLs -> Shortened -> 2,500 QRs saved in 16.8s";
-    });
-  }
-
-  const surveyToggle = document.getElementById("surveyToggle");
-  if (surveyToggle) {
-    surveyToggle.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-view]");
-      if (!btn) return;
-      surveyToggle.querySelectorAll(".c-tab").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById("surveyOut").textContent =
-        btn.getAttribute("data-view") === "in"
-          ? `{"sections": 4, "urls": 2, "images": ["spec.png", "site.png"]}`
-          : `[Craft Card .ai Ready] 4 sections + 2 images aligned on vector artboard`;
-    });
-  }
-
-  const langTabs = document.getElementById("langTabs");
-  if (langTabs) {
-    langTabs.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-lang]");
-      if (!btn) return;
-      langTabs.querySelectorAll(".c-tab").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById("langOut").textContent =
-        btn.getAttribute("data-lang") === "en"
-          ? `[STT] "Where is my warranty replacement?"\n[RAG] Policy Doc #14 -> Ships in 48 hrs.`
-          : `[STT] "Mera warranty replacement kab aayega?"\n[RAG] Policy Doc #14 -> 48 ghante me dispatch hoga.`;
-    });
-  }
 }
 
 function initSite() {
@@ -438,15 +427,53 @@ function initSite() {
   const personalGrid = document.getElementById("personalProjectsGrid");
   workGrid.innerHTML = WORK_PROJECTS.map(renderWorkCard).join("");
   personalGrid.innerHTML = PERSONAL_PROJECTS.map(renderPersonalCard).join("");
-  wireInteractiveConsoles();
 
-  personalGrid.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-gallery-src]");
-    if (!btn) return;
-    const wrap = btn.closest(".gallery-wrap");
-    wrap.querySelectorAll(".c-tab").forEach((t) => t.classList.remove("active"));
-    btn.classList.add("active");
-    wrap.querySelector(".gallery-img").src = btn.getAttribute("data-gallery-src");
+  const lightboxModal = document.getElementById("lightboxModal");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const closeLightboxBtn = document.getElementById("closeLightboxBtn");
+
+  function openLightbox(src, caption) {
+    lightboxImg.src = src;
+    lightboxCaption.textContent = caption || "";
+    lightboxModal.classList.add("open");
+    lightboxModal.setAttribute("aria-hidden", "false");
+  }
+
+  function closeLightbox() {
+    lightboxModal.classList.remove("open");
+    lightboxModal.setAttribute("aria-hidden", "true");
+  }
+
+  document.addEventListener("click", (e) => {
+    const tab = e.target.closest("[data-gallery-src]");
+    if (tab) {
+      const wrap = tab.closest(".gallery-wrap");
+      wrap.querySelectorAll(".c-tab").forEach((t) => t.classList.remove("active"));
+      tab.classList.add("active");
+      const img = wrap.querySelector(".gallery-img");
+      img.src = tab.getAttribute("data-gallery-src");
+      img.setAttribute("data-zoom-img", tab.getAttribute("data-gallery-label"));
+      return;
+    }
+
+    const zoomBtn = e.target.closest("[data-zoom-current]");
+    if (zoomBtn) {
+      const wrap = zoomBtn.closest(".gallery-wrap");
+      const img = wrap.querySelector(".gallery-img");
+      openLightbox(img.src, img.getAttribute("data-zoom-img"));
+      return;
+    }
+
+    const imgEl = e.target.closest("[data-zoom-img]");
+    if (imgEl) {
+      openLightbox(imgEl.src, imgEl.getAttribute("data-zoom-img"));
+    }
+  });
+
+  closeLightboxBtn.addEventListener("click", closeLightbox);
+  lightboxModal.addEventListener("click", (e) => {
+    if (e.target === lightboxModal) closeLightbox();
   });
 
   const filterBar = document.getElementById("workFilterBar");
@@ -487,11 +514,33 @@ function initSite() {
 
     const visualHtml =
       p.gallery && p.gallery.length > 0
-        ? `<div class="gallery-wrap"><img class="gallery-img" src="${p.gallery[0].src}" alt="${p.title}" /></div>`
-        : "";
+        ? `
+          <div class="gallery-wrap">
+            <div class="gallery-head">
+              <div class="gallery-tabs">
+                ${p.gallery
+                  .map((g, i) => `<button class="c-tab ${i === 0 ? "active" : ""}" type="button" data-gallery-src="${g.src}" data-gallery-label="${p.title} — ${g.label}">${g.label}</button>`)
+                  .join("")}
+              </div>
+              <button class="zoom-btn" type="button" data-zoom-current="${p.id}">
+                ${ICONS.zoom}
+                <span>Full View</span>
+              </button>
+            </div>
+            <img class="gallery-img" src="${p.gallery[0].src}" alt="${p.title} — ${p.gallery[0].label}" data-zoom-img="${p.title} — ${p.gallery[0].label}" />
+          </div>
+        `
+        : buildArchitectureFlow(p);
 
     const repoLinks = (p.links || [])
-      .map((l) => `<a href="${l.url}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">${l.label} &nearr;</a>`)
+      .map(
+        (l) => `
+        <a href="${l.url}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          ${ICONS.github}
+          <span>${l.label}</span>
+          ${ICONS.external}
+        </a>`
+      )
       .join("");
 
     modalBody.innerHTML = `
@@ -517,7 +566,7 @@ function initSite() {
       </div>
       <div class="modal-box">
         <h4>Verified Tech Stack</h4>
-        <div class="stack-row" style="margin-top:8px">${p.stack.map((s) => `<span class="stack-pill">${s}</span>`).join("")}</div>
+        <div class="stack-row" style="margin-top:8px">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
       </div>
       ${repoLinks ? `<div class="card-actions">${repoLinks}</div>` : ""}
     `;
@@ -538,7 +587,10 @@ function initSite() {
   });
   closeModalBtn.addEventListener("click", closeModal);
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeModal();
+    if (e.key === "Escape") {
+      closeModal();
+      closeLightbox();
+    }
   });
 
   // Scroll Reveal
@@ -558,14 +610,14 @@ function initSite() {
   // Theme Toggle
   const themeToggle = document.getElementById("themeToggle");
   const themeIcon = document.getElementById("themeIcon");
-  const saved = localStorage.getItem("aj_theme_v7") || "light";
+  const saved = localStorage.getItem("aj_theme_v8") || "light";
   document.documentElement.setAttribute("data-theme", saved);
   themeIcon.innerHTML = saved === "dark" ? "&#9788;" : "&#9790;";
 
   themeToggle.addEventListener("click", () => {
     const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("aj_theme_v7", next);
+    localStorage.setItem("aj_theme_v8", next);
     themeIcon.innerHTML = next === "dark" ? "&#9788;" : "&#9790;";
   });
 
@@ -578,14 +630,15 @@ function initSite() {
   function wireCopy(btnId) {
     const el = document.getElementById(btnId);
     if (!el) return;
-    const orig = el.textContent;
+    const span = el.querySelector("span") || el;
+    const orig = span.textContent;
     el.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText("akshat.jindal.business@gmail.com");
-        el.textContent = "Copied!";
-        setTimeout(() => (el.textContent = orig), 2000);
+        span.textContent = "Copied!";
+        setTimeout(() => (span.textContent = orig), 2000);
       } catch {
-        el.textContent = "akshat.jindal.business@gmail.com";
+        span.textContent = "akshat.jindal.business@gmail.com";
       }
     });
   }
