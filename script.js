@@ -362,9 +362,9 @@ function renderWorkCard(p) {
       </div>
       <h3>${p.title}</h3>
       ${buildArchitectureFlow(p)}
-      <p class="fact-line"><strong>Real Users:</strong> ${p.realUsers}</p>
-      <p class="fact-line"><strong>Problem:</strong> ${p.problem}</p>
-      <p class="fact-line"><strong>Outcome:</strong> ${p.businessImpact}</p>
+      <p class="fact-line"><strong>Users:</strong> ${p.realUsers}</p>
+      <p class="fact-line"><strong>Scope:</strong> ${p.problem}</p>
+      <p class="fact-line"><strong>Impact:</strong> ${p.businessImpact}</p>
       <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
       <div class="card-actions">
         <button class="btn btn-primary btn-sm" type="button" data-open-modal="${p.id}">
@@ -568,21 +568,21 @@ function initSite() {
           <div class="modal-col">
             <div class="modal-two-col">
               <div class="modal-problem">
-                <h4>Business Problem</h4>
+                <h4>Scope &amp; Operational Bottleneck</h4>
                 <p>${p.problem}</p>
               </div>
               <div class="modal-outcome">
-                <h4>Business Outcome</h4>
+                <h4>Engineering Impact</h4>
                 <p>${p.businessImpact}</p>
               </div>
             </div>
             <div class="modal-box">
-              <h4>How I Built &amp; Delivered It</h4>
+              <h4>System Architecture &amp; Execution</h4>
               <div class="step-list">${stepsHtml}</div>
             </div>
             <div class="modal-box">
-              <h4>Real Users &amp; Human Impact</h4>
-              <p><strong>Real Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
+              <h4>Operators &amp; Production Adoption</h4>
+              <p><strong>End Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
             </div>
             <div class="modal-box">
               <h4>Verified Tech Stack</h4>
@@ -598,22 +598,22 @@ function initSite() {
             ${buildArchitectureFlow(p)}
             <div class="modal-kpi-row">${kpiHtml}</div>
             <div class="modal-problem">
-              <h4>Business Problem</h4>
+              <h4>Scope &amp; Operational Bottleneck</h4>
               <p>${p.problem}</p>
             </div>
             <div class="modal-outcome">
-              <h4>Business Outcome</h4>
+              <h4>Engineering Impact</h4>
               <p>${p.businessImpact}</p>
             </div>
           </div>
           <div class="modal-col">
             <div class="modal-box">
-              <h4>How I Built &amp; Delivered It</h4>
+              <h4>System Architecture &amp; Execution</h4>
               <div class="step-list">${stepsHtml}</div>
             </div>
             <div class="modal-box">
-              <h4>Real Users &amp; Human Impact</h4>
-              <p><strong>Real Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
+              <h4>Operators &amp; Production Adoption</h4>
+              <p><strong>End Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
             </div>
             <div class="modal-box">
               <h4>Verified Tech Stack</h4>
