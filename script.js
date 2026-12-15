@@ -248,11 +248,11 @@ const PERSONAL_PROJECTS = [
     problem:
       "I wanted one desktop workspace where my operating system, AI terminal, API keys, cloud/GitHub setup, and sprint boards all work together instead of switching across five separate tools.",
     steps: [
-      "Architected a 6-crate Rust workspace (engo-core, engo-desktop, engo-fs, engo-gatekeeper, engo-pty, engo-server) running Axum HTTP/WebSocket APIs, WorkspaceSandbox jailroot, and rust-embed UI bundling.",
-      "Wired an interactive Claude Code ConPTY 4-pane multiplexer directly to an encrypted local Model Vault (Claude, Gemini, OpenAI, llama.cpp/vLLM).",
-      "Built Agile/QA telemetry boards and a Cloudflare Workers + KV remote kill-switch inside one portable desktop executable."
+      "Architected a modular 6-crate Rust workspace (core, desktop, fs sandbox, gatekeeper, pty terminal, local server) with HTTP/WebSocket streaming and single-binary UI bundling.",
+      "Wired an interactive Claude Code ConPTY 4-pane multiplexer directly to filesystem path sandboxing (WorkspaceSandbox) and an encrypted local Model Vault (Claude, Gemini, OpenAI, llama.cpp/vLLM).",
+      "Added Agile/QA telemetry boards and a Cloudflare Workers + KV remote kill-switch inside one portable desktop executable."
     ],
-    stack: ["Rust (Tokio, Axum, ConPTY)", "Node.js (xterm.js, node-pty)", "Claude Code PTY", "Cloudflare Workers & KV", "WorkspaceSandbox"],
+    stack: ["Rust (Axum, ConPTY)", "Node.js (xterm.js)", "Claude Code PTY", "Cloudflare Workers & KV", "WorkspaceSandbox"],
     businessImpact:
       "Unifies local execution, AI coding agents, token telemetry, and remote per-device access governance in one zero-install binary.",
     humanImpact:
