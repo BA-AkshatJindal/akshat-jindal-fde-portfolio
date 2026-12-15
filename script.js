@@ -665,20 +665,6 @@ function initSite() {
   );
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
-  // Theme Toggle
-  const themeToggle = document.getElementById("themeToggle");
-  const themeIcon = document.getElementById("themeIcon");
-  const saved = localStorage.getItem("aj_theme_v8") || "light";
-  document.documentElement.setAttribute("data-theme", saved);
-  themeIcon.innerHTML = saved === "dark" ? "&#9788;" : "&#9790;";
-
-  themeToggle.addEventListener("click", () => {
-    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("aj_theme_v8", next);
-    themeIcon.innerHTML = next === "dark" ? "&#9788;" : "&#9790;";
-  });
-
   // Mobile Menu
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const navLinks = document.getElementById("navLinks");
