@@ -1,14 +1,25 @@
-# Akshat Jindal — Forward Deployed Engineer Portfolio
+# Akshat Jindal — Portfolio Site
 
-Static portfolio website ready for **GitHub Pages** deployment.
+Static single-page portfolio hosted on **GitHub Pages**:
+https://ba-akshatjindal.github.io/akshat-jindal-fde-portfolio/
 
 ## Structure
-- `index.html` — Single-page layout separating **Work Experience Projects** and **Personal Learning & R&D Projects**, with downloadable Resume & Universal Cover Letter PDFs.
-- `styles.css` — Responsive dark/light theme.
-- `script.js` — All project case studies (`WORK_PROJECTS` and `PERSONAL_PROJECTS`) in one clean JS array so adding screenshots, GitHub repo links, or live demo URLs is a 1-line edit.
-- `assets/` — Compiled PDF Resume, Cover Letter, and `screenshots/` folder.
+- `index.html` — Single-page layout with Overview, How I Deliver, Case Studies (5), Personal Projects (3), Experience & Education, and Contact sections, plus Open Graph preview tags and an inline SVG favicon.
+- `styles.css` — Multi-tone responsive editorial layout with mobile breakpoints and `prefers-reduced-motion` support.
+- `script.js` — Holds `WORK_PROJECTS` and `PERSONAL_PROJECTS` data, renders project cards, gallery tabs, screenshot lightbox, case-study modals, copy-email buttons, and mobile navigation.
+- `assets/` — Resume PDF, `hero_illustration.jpg` (used for social link previews), and `screenshots/`.
 
-## How to Add Screenshots & Links Later
-1. Drop your sanitized PNG/JPG screenshots into `assets/screenshots/`.
-2. Open `script.js` and update `screenshot`, `repoUrl`, or `demoUrl` on any project object.
-3. Commit and push to GitHub — GitHub Pages updates automatically.
+## Local Preview
+Run a quick static server from this folder and open `http://localhost:8000`:
+
+```bash
+python3 -m http.server 8000
+```
+
+## Editing Projects
+1. Add sanitized PNG/JPG screenshots into `assets/screenshots/`.
+2. Update the matching object inside `WORK_PROJECTS` or `PERSONAL_PROJECTS` in `script.js`:
+   - `role`, `problem`, `steps`, `businessImpact`, `stack`, `kpis`
+   - `gallery` for screenshot tabs
+   - `links` for public GitHub/demo URLs
+3. Update the `?v=` query parameter on `styles.css` and `script.js` in `index.html` after edits, then commit and push to `main`.

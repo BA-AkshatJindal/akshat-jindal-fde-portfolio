@@ -13,12 +13,12 @@ function getTechIcon(tag) {
     `<svg class="t-ico" style="color:${color}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 
   if (t.includes("python")) {
-    return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="#3776AB" d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8V6h4v.8H6.3S3 6.4 3 11s2.9 4.5 2.9 4.5h1.7v-2.1s-.1-2.9 2.8-2.9h4.8s2.7 0 2.7-2.6V4.7S18.3 2 11.9 2zm-1.6 1.5a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/><path fill="#FFD43B" d="M12.1 22c4.1 0 3.8-1.8 3.8-1.8V18h-4v-.8h5.8S21 17.6 21 13s-2.9-4.5-2.9-4.5h-1.7v2.1s.1 2.9-2.8 2.9H8.8s-2.7 0-2.7 2.6v3.2S5.7 22 12.1 22zm1.6-1.5a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>`;
+    return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="#3776AB" d="M11.9 2C7.8 2 8.1 3.8 8.1 3.8V6h4v.8H6.3S3 6.4 3 11s2.9 4.5 2.9 4.5h1.7v-2.1s-.1-2.9 2.8-2.9h4.8s2.7 0 2.7-2.6V4.7S18.3 2 11.9 2zm-1.6 1.5a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/><path fill="#FFD43B" d="M12.1 22c4.1 0 3.8-1.8 3.8-1.8V18h-4v-.8h5.8S21 17.6 21 13s-2.9-4.5-2.9-4.5h-1.7v2.1s.1 2.9-2.8 2.9H8.8s-2.7 0-2.7 2.6v3.2S5.7 22 12.1 22zm1.6-1.5a.9.9 0 1 1 0-1.8.9.9 0 0 1 0-1.8z"/></svg>`;
   }
   if (t.includes("react")) {
     return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="#0EA5E9"/><g fill="none" stroke="#0EA5E9" stroke-width="1.5"><ellipse cx="12" cy="12" rx="10" ry="4.1"/><ellipse cx="12" cy="12" rx="10" ry="4.1" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.1" transform="rotate(120 12 12)"/></g></svg>`;
   }
-  if (t.includes(".net") || t.includes("microsoft")) {
+  if (t.includes(".net") || t.includes("microsoft foundry") || t.includes("microsoft")) {
     return `<svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#512BD4"/><path d="M5.5 16V8h1.6l3.2 5.4V8h1.5v8h-1.6L7 10.6V16H5.5zm8.2 0V8h4.8v1.4h-3.2v1.9h2.9v1.3h-2.9v2h3.3V16h-4.9z" fill="#fff"/></svg>`;
   }
   if (t.includes("rust")) {
@@ -86,30 +86,31 @@ const WORK_PROJECTS = [
     id: "tiletalk",
     category: "ai",
     wide: true,
-    title: "TileTalk (T-I-L-E-T-A-L-K) — Call Scoring, Analytics & Chatbot",
-    org: "Webority Technologies • Major Tile Brand (like Kajaria)",
-    badge: "Python + React + OpenAI/Gemini",
-    outcomePill: "100% Automated Call Scoring",
+    title: "TileTalk — Call Scoring, Analytics & Chatbot",
+    org: "Webority Technologies • Indian Tile Manufacturer",
+    badge: "Python + React + OpenAI / Gemini",
+    outcomePill: "Automated SOP Scoring",
     flowLabel: "Call Recording -> JSON -> SOP Scoring -> Dashboard",
-    flow: ["CRM Call Audio", "Python Transcript -> JSON", "SOP Parameter Matcher", "OpenAI + Gemini 3.5 / 3.0", "Analytics Dashboard & Chatbot"],
+    flow: ["CRM Call Audio", "Python Transcript -> JSON", "SOP Parameter Matcher", "OpenAI + Gemini Fallback", "Analytics Dashboard & Chatbot"],
     kpis: [
-      { val: "100%", label: "Call Audit Coverage" },
-      { val: "0", label: "Extra QA Staff Needed" },
-      { val: "3.5 / 3.0", label: "Gemini Fallback Models" }
+      { val: "JSON Rules", label: "Multi-Parameter SOPs" },
+      { val: "Fallback Chain", label: "OpenAI + Gemini" },
+      { val: "Web UI", label: "Dashboard & Chatbot" }
     ],
-    realUsers: "Regional sales managers, call-center QA leads, and customer support supervisors reviewing rep performance",
+    role: "Defined calling SOP schemas, built the Python transcript-to-JSON scoring pipeline with model fallback, and shipped the React.js dashboard and Q&A chatbot.",
+    realUsers: "Regional sales managers, call-center QA leads, and customer support supervisors",
     problem:
-      "A major tile brand (like Kajaria) was getting hundreds of CRM sales and support calls daily, but managers had no way to check if reps followed calling SOPs, answered buyer questions properly, or handled objections without manually listening to hours of audio.",
+      "An Indian tile manufacturer received daily CRM sales and support calls, but managers had to listen to recordings manually to check if reps followed calling SOPs and handled objections.",
     steps: [
-      "Owned discovery through production deployment: structured multi-parameter calling SOPs as strict JSON contracts.",
-      "Built the Python backend to convert call audio transcripts into clean JSON payloads matched against every SOP score rule.",
-      "Integrated OpenAI with a Gemini 3.5 Flash / 3.0 Flash-Lite fallback chain powering a React.js analytics dashboard and Q&A chatbot."
+      "Defined multi-parameter calling SOPs as structured JSON contracts with sales and QA stakeholders.",
+      "Built the Python backend to turn call transcripts into validated JSON payloads scored against each SOP rule.",
+      "Added OpenAI with a Gemini 3.5 Flash and Gemini 3.0 Flash-Lite fallback chain powering a React.js analytics dashboard and Q&A chatbot."
     ],
-    stack: ["Python", "React.js", "OpenAI", "Gemini 3.5 Flash", "Gemini 3.0 Flash Lite", "JSON Scoring", "REST APIs"],
+    stack: ["Python", "React.js", "OpenAI", "Gemini 3.5 Flash", "Gemini 3.0 Flash-Lite", "JSON Schema", "REST APIs"],
     businessImpact:
-      "Replaced random manual call sampling with 100% automated SOP scoring across every call — helping managers spot sales leaks quickly without hiring extra QA staff.",
+      "Replaced random manual call sampling with automated SOP scoring across recorded calls so managers can review coaching gaps faster.",
     humanImpact:
-      "Managers spend their time coaching reps with clear facts instead of listening to long recordings, and reps get fair, data-backed feedback."
+      "Managers spend more time coaching reps using structured call summaries instead of manually scanning long audio files."
   },
   {
     id: "healthcare-rcm",
@@ -117,86 +118,89 @@ const WORK_PROJECTS = [
     wide: false,
     title: "US Healthcare Revenue Cycle Management (RCM)",
     org: "Webority Technologies • US Healthcare",
-    badge: ".NET + React + Azure AI Foundry",
-    outcomePill: "Pre-Submit Denial Catch",
+    badge: ".NET + React + Microsoft Foundry",
+    outcomePill: "Pre-Submit Claim Checks",
     flowLabel: "EHR Data -> Claim Checks -> Priority Billing Queue",
-    flow: ["EHR / EMR Feeds", ".NET Core APIs", "Azure AI Foundry", "Semantic Kernel", "Priority Billing Queue"],
+    flow: ["EHR / EMR Feeds", ".NET Core APIs", "Microsoft Foundry", "Semantic Kernel", "Priority Billing Queue"],
     kpis: [
-      { val: "Pre-Submit", label: "Catch Errors Early" },
-      { val: "REST + SQL", label: "EHR Validation Layer" },
-      { val: "Semantic Kernel", label: "Agentic Triage Gate" }
+      { val: "Pre-Submit", label: "Claim Validation" },
+      { val: "REST + SQL", label: "EHR Data Rules" },
+      { val: "Human Review", label: "Billing Sign-Off" }
     ],
+    role: "Business & Technical Analyst — worked alongside .NET and React.js engineers to specify EHR API mappings, SQL claim-validation rules, Power BI reporting needs, and UAT.",
     realUsers: "US medical billing specialists, denial management teams, and RCM operations leads",
     problem:
-      "US healthcare billing teams were losing time and money every week due to scattered EHR/EMR data, manual claim sorting, and avoidable payer denials that delayed payments.",
+      "Billing teams lost time weekly to fragmented EHR/EMR data, manual claim sorting, and avoidable payer denials that delayed reimbursement.",
     steps: [
-      "Served as Business & Technical BA alongside .NET and React engineers, mapping field-level EHR/EMR REST API requirements.",
-      "Designed relational SQL claim validation rules, denial root-cause logic, and priority work queues with Azure AI Foundry and Semantic Kernel.",
-      "Managed UAT validation cycles and post-launch onboarding for US billing and denial management teams."
+      "Mapped field-level EHR/EMR REST API requirements alongside .NET and React.js engineers.",
+      "Specified relational SQL claim validation rules, denial root-cause tags, Power BI reporting views, and priority work queues using Microsoft Foundry and Semantic Kernel.",
+      "Defined how automated checks flag incomplete claims for billing specialists to verify and resolve before submission."
     ],
-    stack: [".NET", "React.js", "Azure AI Foundry", "Semantic Kernel", "SQL", "Power BI", "REST APIs"],
+    stack: [".NET", "React.js", "Microsoft Foundry", "Semantic Kernel", "SQL", "Power BI", "REST APIs"],
     businessImpact:
-      "Moved claim error detection upstream into pre-submission scrubbing queues so billing ops resolve coding gaps before payer rejection.",
+      "Moved claim error checks upstream into pre-submission queues so billing teams catch missing codes before payer rejection.",
     humanImpact:
-      "Billing teams fix missing claim info right away instead of chasing rejected claims for weeks."
+      "Billing specialists focus on reviewing flagged exceptions instead of chasing preventable denials for weeks."
   },
   {
     id: "qr-label-studio",
     category: "automation",
     wide: false,
     title: "QR Label Studio — Bulk URL-to-QR Automation",
-    org: "End-to-End Python Automation",
+    org: "Python Automation Build",
     badge: "Python Automation",
-    outcomePill: "Zero Manual Formatting",
+    outcomePill: "Deterministic Batch QR",
     flowLabel: "Upload URLs -> Shorten -> Bulk QR Download",
-    flow: ["Upload URL File", "Python Backend", "Short-Link API", "Bulk QR Render", "Instant Local Download"],
+    flow: ["Upload URL File", "Python Backend", "Short-Link API", "Bulk QR Render", "ZIP Download"],
     kpis: [
-      { val: "1 Upload", label: "Whole Batch Done" },
-      { val: "0", label: "Runtime AI Agents" },
-      { val: "100%", label: "Manual Work Replaced" }
+      { val: "1 Upload", label: "Batch Input File" },
+      { val: "No LLM", label: "Deterministic Rules" },
+      { val: "ZIP Output", label: "Ready to Print" }
     ],
+    role: "Built end-to-end in Python after gathering batch formatting requirements from packaging and operations staff.",
     realUsers: "Non-technical packaging, SKU operations, and marketing team members",
     problem:
-      "Packaging and operations staff spent hours manually shortening long lists of product URLs and generating branded QR labels one by one, slowing down bulk campaigns.",
+      "Packaging and operations staff shortened long lists of product URLs and generated QR labels one by one by hand, slowing down bulk campaigns.",
     steps: [
-      "Worked directly with packaging and ops staff to eliminate repetitive manual link shortening and QR formatting.",
-      "Built a deterministic Python batch engine (zero runtime AI dependency) that validates uploaded URL sheets cleanly.",
-      "Connects via REST link-shortening APIs, renders print-ready QR assets in bulk, and packages downloadable ZIPs in seconds."
+      "Scoped the manual URL-shortening and label-formatting workflow with packaging and operations staff.",
+      "Built a deterministic Python batch engine (no runtime LLM needed) that validates uploaded CSV/Excel URL sheets.",
+      "Connects to a REST link-shortening API, renders print-ready QR codes in bulk, and exports downloadable ZIP archives."
     ],
     stack: ["Python", "URL Shortener API", "QR Libraries", "Pandas", "Bulk Archive Export"],
     businessImpact:
-      "Replaced slow manual copy-paste work with a single file upload — saving hours per batch with zero human formatting mistakes.",
+      "Replaced repetitive one-by-one link shortening and QR formatting with a single file upload and automated batch export.",
     humanImpact:
-      "Non-technical staff finish bulk packaging QR jobs on their own in seconds."
+      "Non-technical staff run bulk packaging QR batches themselves without manual copy-paste prep."
   },
   {
     id: "survey-illustrator",
     category: "dotnet",
     wide: false,
-    title: "AI Survey-to-Adobe Illustrator Pipeline",
-    org: "Webority Technologies (In Progress)",
-    badge: ".NET + Craft Card + MS AI",
-    outcomePill: "Ready-to-Use .ai Files",
-    flowLabel: "Survey Submissions -> AI Mapping -> Ready .ai Output",
-    flow: ["Survey URLs & Images", "Microsoft AI Framework", ".NET + React.js", "Craft Card Library", "Ready .ai File"],
+    title: "Survey-to-Adobe Illustrator Pipeline",
+    org: "Webority Technologies • In Progress (Prototype)",
+    badge: ".NET + Craft Card (In Progress)",
+    outcomePill: "In Progress — Prototype",
+    flowLabel: "Survey Submissions -> Field Mapping -> .ai Output",
+    flow: ["Survey URLs & Images", ".NET AI Integration", ".NET + React.js", "Craft Card Library", "Editable .ai File"],
     kpis: [
-      { val: "Multi-Section", label: "Text + URLs + Images" },
-      { val: "Craft Card", label: "Open-Source .ai Tool" },
-      { val: ".NET + React", label: "Production Stack" }
+      { val: "Prototype", label: "Current Status" },
+      { val: "Multi-Section", label: "Text, URLs & Images" },
+      { val: "Craft Card", label: "Open-Source .ai Tool" }
     ],
-    realUsers: "Graphic designers, survey coordinators, and end clients waiting for design files",
+    role: "Contributing business analysis, survey-to-template mapping rules, and prototype pipeline integration across .NET, React.js, and Craft Card.",
+    realUsers: "Graphic designers, survey coordinators, and end clients waiting for formatted files",
     problem:
-      "Designers receive multi-section survey submissions packed with text details, URLs, and uploaded images that they currently copy, resize, and format into Adobe Illustrator files by hand.",
+      "Designers receive multi-section survey submissions containing text, URLs, and uploaded images that they currently copy, resize, and place into Adobe Illustrator files manually.",
     steps: [
-      "Building an automated .NET backend and React.js frontend pipeline powered by the Microsoft AI framework.",
-      "Parses multi-section survey payloads (nested text, URLs, uploaded imagery) and maps elements to fixed template coordinates.",
-      "Programmatically generates editable Adobe Illustrator (.ai) files via the open-source Craft Card library."
+      "Prototyping a .NET backend and React.js frontend pipeline using .NET AI tooling and structured payload mapping.",
+      "Parses multi-section survey responses (nested text, URLs, uploaded images) and maps elements onto fixed template coordinates.",
+      "Uses the open-source Craft Card library to generate editable Adobe Illustrator (.ai) files for designer review."
     ],
-    stack: [".NET", "React.js", "Craft Card Library", "Microsoft AI Framework", "REST APIs"],
+    stack: [".NET", "React.js", "Craft Card Library", ".NET AI Integration", "REST APIs"],
     businessImpact:
-      "Aims to eliminate manual designer layout hours per survey and cut wait time from slow manual queues to automated file generation.",
+      "Designed to reduce manual layout assembly per survey once complete, keeping template coordinates consistent for designers.",
     humanImpact:
-      "Frees skilled designers from repetitive copy-paste formatting so clients receive deliverables much faster."
+      "Helps designers spend less time on repetitive copy-paste layout work and more time on final review."
   },
   {
     id: "voice-web-chatbot",
@@ -205,27 +209,28 @@ const WORK_PROJECTS = [
     title: "Multilingual Real-Time Voice & Web Chatbot",
     org: "Webority Technologies",
     badge: "Python + STT/TTS + Custom RAG",
-    outcomePill: "Real-Time Multi-Language",
+    outcomePill: "Multilingual Voice & Chat",
     flowLabel: "Voice / Chat -> Live STT -> Custom RAG -> Live TTS",
     flow: ["Live Audio / Chat", "Real-Time STT", "Custom Python RAG", "OpenAI LLM", "Real-Time TTS"],
     kpis: [
-      { val: "Real-Time", label: "Live Voice & Chat" },
-      { val: "Custom RAG", label: "Built From Scratch" },
-      { val: "Python", label: "End-to-End Backend" }
+      { val: "Voice + Web", label: "Dual Channel" },
+      { val: "Custom RAG", label: "Doc Retrieval" },
+      { val: "Python", label: "Backend Runtime" }
     ],
+    role: "Built the Python backend connecting real-time STT/TTS streams, document chunking/retrieval, and multi-turn OpenAI responses.",
     realUsers: "Multi-language callers, website visitors, and client support admins",
     problem:
-      "Support teams faced heavy incoming calls and chats across multiple languages, where rigid press-1 phone menus frustrated customers and raised live-agent costs.",
+      "Support teams received incoming calls and web chats across multiple languages, where rigid press-1 phone menus frustrated callers and increased live-agent load.",
     steps: [
-      "Engineered the end-to-end Python backend integrating the OpenAI API for multi-turn voice and web chat state.",
-      "Connected low-latency real-time Speech-to-Text (STT) and Text-to-Speech (TTS) audio streams across multiple languages.",
-      "Built a custom Retrieval-Augmented Generation (RAG) engine from scratch so responses stay strictly grounded in verified client docs."
+      "Built the Python backend integrating the OpenAI API for multi-turn voice and web chat state.",
+      "Connected real-time Speech-to-Text (STT) and Text-to-Speech (TTS) audio streams across multiple languages.",
+      "Implemented a custom Retrieval-Augmented Generation (RAG) pipeline so answers pull directly from client documents."
     ],
     stack: ["Python", "OpenAI API", "Real-Time STT & TTS", "Custom RAG", "Vector Chunking"],
     businessImpact:
-      "Handled first-line multi-language customer queries automatically across voice and chat, lowering support team escalation load.",
+      "Supports first-line multilingual customer queries over voice and chat while keeping replies tied to client documentation.",
     humanImpact:
-      "Callers get quick, helpful answers in their own language instead of getting stuck in automated phone trees."
+      "Callers get conversational help in their own language instead of navigating rigid automated phone menus."
   }
 ];
 
@@ -233,66 +238,68 @@ const PERSONAL_PROJECTS = [
   {
     id: "engo-studio",
     wide: true,
-    title: "ENGO.STUDIO — AI-Native Operating System & Desktop IDE",
-    org: "Personal R&D • Public GitHub Repo + Desktop OS",
-    badge: "Rust + Web + AI Terminal + Cloud",
-    outcomePill: "Single .exe AI Workspace",
-    flowLabel: "OS, 4-Split ConPTY Terminal, AI Vault & Cloud Connected",
-    flow: ["Windows ConPTY 4-Split", "Claude Code PTY CLI", "Encrypted Model Vault", "Rust Axum + Jailroot", "Cloudflare Kill-Switch"],
+    title: "ENGO.STUDIO — Desktop AI Workspace & Web Showcase",
+    org: "Personal R&D • Public Web Showcase & Launcher Repo",
+    badge: "Desktop UI + AI Terminal + Cloud",
+    outcomePill: "Unified AI Workspace",
+    flowLabel: "Terminal, Model Vault, Sprint Telemetry & Web Showcase",
+    flow: ["4-Split AI Terminal", "Claude Code CLI", "Encrypted Model Vault", "Workspace Sandbox", "Cloudflare Workers KV"],
     kpis: [
-      { val: "6 Crates", label: "Rust Backend" },
-      { val: "4-Split", label: "Windows AI Terminal" },
-      { val: "Cloudflare KV", label: "Remote Kill-Switch" }
+      { val: "4-Split", label: "Terminal Layout" },
+      { val: "Web Repo", label: "Showcase & Launchers" },
+      { val: "Cloudflare KV", label: "Remote Access Check" }
     ],
-    realUsers: "Forward deployed engineers, AI builders, and technical PMs",
+    role: "Independent creator — built the UI showcase, launcher scripts, and desktop workspace prototypes.",
+    realUsers: "Builders and technical product managers working across terminals and AI tools",
     problem:
-      "I wanted one desktop workspace where my operating system, AI terminal, API keys, cloud/GitHub setup, and sprint boards all work together instead of switching across five separate tools.",
+      "I wanted one workspace bringing together my AI terminal, API keys, sprint boards, and cloud access controls instead of juggling separate windows.",
     steps: [
-      "Architected a modular 6-crate Rust workspace (core, desktop, fs sandbox, gatekeeper, pty terminal, local server) with HTTP/WebSocket streaming and single-binary UI bundling.",
-      "Wired an interactive Claude Code ConPTY 4-pane multiplexer directly to filesystem path sandboxing (WorkspaceSandbox) and an encrypted local Model Vault (Claude, Gemini, OpenAI, llama.cpp/vLLM).",
-      "Added Agile/QA telemetry boards and a Cloudflare Workers + KV remote kill-switch inside one portable desktop executable."
+      "Designed a unified interface combining a 4-split terminal layout (xterm.js / ConPTY concept), encrypted local API-key vault views, and sprint telemetry boards.",
+      "Explored Cloudflare Workers + KV for remote per-device access controls alongside local launcher scripts.",
+      "Note: The public GitHub repo currently hosts the web showcase, interactive demo UI, and CLI launcher scripts."
     ],
-    stack: ["Rust (Axum, ConPTY)", "Node.js (xterm.js)", "Claude Code PTY", "Cloudflare Workers & KV", "WorkspaceSandbox"],
+    stack: ["JavaScript", "HTML/CSS", "Node.js (xterm.js)", "Claude Code", "Cloudflare Workers & KV"],
     businessImpact:
-      "Unifies local execution, AI coding agents, token telemetry, and remote per-device access governance in one zero-install binary.",
+      "Combines terminal views, model configuration, and sprint tracking into one consistent interface.",
     humanImpact:
-      "Lets AI and developers collaborate inside one cohesive workspace without tool-switching friction.",
+      "Reduces context-switching between separate browser tabs, terminals, and config tools.",
     gallery: [
       { label: "ConPTY & Linked Terminal", src: "assets/screenshots/engo_terminal.png" },
       { label: "Telemetry & Sprint Boards", src: "assets/screenshots/engo_telemetry.png" },
       { label: "AI Model Vault & Cloud", src: "assets/screenshots/engo_vault.png" }
     ],
     links: [
-      { label: "GitHub: engo.studio", url: "https://github.com/BA-AkshatJindal/engo.studio" }
+      { label: "GitHub: engo.studio (Web & Showcase)", url: "https://github.com/BA-AkshatJindal/engo.studio" }
     ]
   },
   {
     id: "linkedin-auto-poster",
     wide: false,
-    title: "Autonomous LinkedIn Growth & Content Engine",
-    org: "Personal R&D • Public Open-Source Repo",
+    title: "Scheduled LinkedIn Content & Carousel Pipeline",
+    org: "Personal R&D • Public GitHub Repo",
     badge: "Python + GitHub Actions + Gemini",
-    outcomePill: "$0/mo • 99.9% Autonomous",
+    outcomePill: "Automated Draft & Publish",
     flowLabel: "Trends -> Memory Check -> Gemini Draft & Judge -> LinkedIn",
     flow: ["Google & HN Trends", "15-Post Memory Check", "Gemini + 6-Pt Judge", "Carousel / FLUX Visual", "LinkedIn REST Publish"],
     kpis: [
-      { val: "$0.00/mo", label: "Free-Tier Stack" },
-      { val: "0 min/wk", label: "Manual Review" },
-      { val: "6-Point", label: "Self-Review Judge" }
+      { val: "GitHub Actions", label: "Scheduled CI Run" },
+      { val: "15 Posts", label: "Deduplication Window" },
+      { val: "6-Point", label: "Automated Rubric" }
     ],
-    realUsers: "Founders, consultants, and product or engineering leaders",
+    role: "Independent creator — built the Python orchestrator, trend ingestion, fallback router, PDF/visual generator, and LinkedIn API integration.",
+    realUsers: "Builders and practitioners sharing technical posts consistently",
     problem:
-      "Keeping a LinkedIn profile active with real, practitioner-level posts and carousels costs $3,000–$5,000/month with agencies or takes 15+ hours a week manually.",
+      "Maintaining a regular LinkedIn publishing cadence with original drafts, topic deduplication, and clean carousel visuals takes steady weekly effort.",
     steps: [
-      "Engineered a 2,100+ line Python CI/CD orchestrator (post.py) running twice daily on GitHub Actions with Google & HN trend ingestion and 15-post deduplication memory.",
-      "Rotates across a Gemini model fallback cascade (3.6 Flash, 3.5 Flash-Lite, 3.1 Pro, 2.5 Flash) and validates posts with a 6-point Reflexion judge.",
-      "Renders 3-slide ReportLab dark-mode PDF carousels or FLUX visuals and publishes directly via LinkedIn REST APIs."
+      "Built a scheduled Python workflow (post.py) on GitHub Actions that pulls Google and Hacker News trends and checks a 15-post history file to avoid repeats.",
+      "Added a Gemini model fallback chain (Gemini 3.6 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Pro, Gemini 2.5 Flash) and a 6-point self-review rubric.",
+      "Generates 3-slide ReportLab PDF carousels or Pollinations FLUX visuals and publishes via the LinkedIn REST API."
     ],
-    stack: ["Python 3.11+", "GitHub Actions", "Gemini 3.6 / 3.5-Lite / 3.1 Pro", "Pollinations FLUX", "LinkedIn REST APIs", "ReportLab PDF"],
+    stack: ["Python 3.11+", "GitHub Actions", "Gemini 3.6 Flash", "Gemini 3.5 Flash-Lite", "Gemini 3.1 Pro", "Gemini 2.5 Flash", "Pollinations FLUX", "LinkedIn REST APIs", "ReportLab PDF"],
     businessImpact:
-      "Runs at $0.00/month on free-tier infrastructure with 0 minutes/week of manual editing, replacing expensive agency retainers.",
+      "Automates trend sourcing, draft scoring, visual formatting, and scheduled API publishing end to end on GitHub Actions.",
     humanImpact:
-      "Keeps LinkedIn consistently active without weekly writing burnout.",
+      "Turns repetitive research and carousel layout work into a repeatable CI/CD workflow.",
     gallery: [
       { label: "3-Slide PDF Carousel", src: "assets/screenshots/linkedin_carousel_preview.png" },
       { label: "FLUX Studio Visual", src: "assets/screenshots/linkedin_flux_preview.png" }
@@ -304,30 +311,31 @@ const PERSONAL_PROJECTS = [
   {
     id: "naukri-job-agents",
     wide: false,
-    title: "Naukri / NaukriGulf Auto-Updater & Job-Apply Bots",
-    org: "Personal R&D • Automation Repos",
-    badge: "Playwright + Claude + Runners",
-    outcomePill: "India + GCC Automation",
-    flowLabel: "Scheduled Refresh -> Claude Job Scoring -> Safe Human Submit",
-    flow: ["GitHub Actions / Scheduler", "Playwright Persistent Auth", "Claude JD Scorer", "Retry & Desktop Alerts", "1-Click Human Submit"],
+    title: "Naukri / NaukriGulf Profile Refresher & Playwright Tools",
+    org: "Personal R&D • Public GitHub Repos",
+    badge: "Playwright + Claude + Schedulers",
+    outcomePill: "Human-Confirm Gate",
+    flowLabel: "Scheduled Refresh -> Claude JD Scoring -> Manual Submit",
+    flow: ["GitHub Actions / Scheduler", "Playwright Persistent Auth", "Claude JD Scorer", "Retry & Desktop Alerts", "Manual Human Submit"],
     kpis: [
-      { val: "2 Markets", label: "India + GCC / UAE" },
-      { val: "Daily", label: "Auto Profile Refresh" },
+      { val: "2 Portals", label: "India + GCC / UAE" },
+      { val: "Persistent", label: "Browser State" },
       { val: "Human Gate", label: "Manual Submit Check" }
     ],
-    realUsers: "Active job seekers applying to Indian and GCC/international roles",
+    role: "Independent creator — built Playwright scripts, retry logic, scheduler setup, and JD-matching helpers with manual submission checks.",
+    realUsers: "Job seekers tracking opportunities on Indian and GCC/UAE portals",
     problem:
-      "Profiles lose recruiter visibility when not updated daily, and manually refreshing job portals and tailoring cover notes wastes hours every week.",
+      "Keeping job-portal profiles updated and reviewing role descriptions across multiple boards takes repetitive daily effort.",
     steps: [
       "Built modular Playwright scripts (update_profile.py, auto_apply.py, setup_scheduler.py) with persistent Chromium contexts and exponential backoff.",
-      "Connected self-hosted GitHub Actions runners, Windows Task Scheduler catch-up, and desktop alerts for domestic & GCC/UAE updates.",
-      "Added Claude-assisted JD match scoring, salary filters, and tailored cover notes with a manual human-confirm check before final submission."
+      "Wired self-hosted GitHub Actions runners, Windows Task Scheduler catch-up, and desktop alerts for portal checks.",
+      "Added Claude-assisted JD match scoring and salary filters while keeping a manual human-confirm step before any submission."
     ],
     stack: ["Python", "Playwright", "Claude API", "GitHub Actions Runners", "Windows Task Scheduler"],
     businessImpact:
-      "Removes repetitive daily job portal upkeep across Indian and GCC/UAE portals while keeping outreach focused.",
+      "Automates scheduled profile upkeep and JD filtering while preventing unattended application submissions.",
     humanImpact:
-      "Saves hours every week while ensuring every submitted application is manually confirmed.",
+      "Cuts repetitive portal clicks and keeps a human review check in the loop for every role.",
     gallery: [],
     links: [
       { label: "naukri-profile-updater", url: "https://github.com/BA-AkshatJindal/naukri-profile-updater" },
@@ -353,6 +361,19 @@ function buildArchitectureFlow(p) {
   `;
 }
 
+function renderRepoControls(p) {
+  return (p.links || [])
+    .map(
+      (l) => `
+      <a href="${l.url}" target="_blank" rel="noopener" class="btn btn-dark-outline btn-sm">
+        ${ICONS.github}
+        <span>${l.label}</span>
+        ${ICONS.external}
+      </a>`
+    )
+    .join("");
+}
+
 function renderWorkCard(p) {
   return `
     <article class="project-card ${p.wide ? "work-wide" : ""} reveal" data-category="${p.category}">
@@ -362,9 +383,9 @@ function renderWorkCard(p) {
       </div>
       <h3>${p.title}</h3>
       ${buildArchitectureFlow(p)}
-      <p class="fact-line"><strong>Users:</strong> ${p.realUsers}</p>
-      <p class="fact-line"><strong>Scope:</strong> ${p.problem}</p>
-      <p class="fact-line"><strong>Impact:</strong> ${p.businessImpact}</p>
+      <p class="fact-line"><strong>My Role:</strong> ${p.role}</p>
+      <p class="fact-line"><strong>Problem:</strong> ${p.problem}</p>
+      <p class="fact-line"><strong>Outcome:</strong> ${p.businessImpact}</p>
       <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
       <div class="card-actions">
         <button class="btn btn-primary btn-sm" type="button" data-open-modal="${p.id}">
@@ -397,16 +418,7 @@ function renderPersonalCard(p) {
     `
     : buildArchitectureFlow(p);
 
-  const repoButtons = (p.links || [])
-    .map(
-      (l) => `
-      <a href="${l.url}" target="_blank" rel="noopener" class="btn btn-dark-outline btn-sm">
-        ${ICONS.github}
-        <span>${l.label}</span>
-        ${ICONS.external}
-      </a>`
-    )
-    .join("");
+  const repoControls = renderRepoControls(p);
 
   return `
     <article class="rd-card ${p.wide ? "rd-wide" : ""} reveal">
@@ -416,7 +428,7 @@ function renderPersonalCard(p) {
       </div>
       <h3>${p.title}</h3>
       ${visualHtml}
-      <p class="fact-line"><strong>Real Users:</strong> ${p.realUsers}</p>
+      <p class="fact-line"><strong>My Role:</strong> ${p.role}</p>
       <p class="fact-line"><strong>Outcome:</strong> ${p.businessImpact}</p>
       <div class="stack-row">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
       <div class="card-actions">
@@ -424,7 +436,7 @@ function renderPersonalCard(p) {
           <span>Architecture &amp; Details</span>
           ${ICONS.arrow}
         </button>
-        ${repoButtons}
+        ${repoControls}
       </div>
     </article>
   `;
@@ -440,20 +452,37 @@ function initSite() {
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxCaption = document.getElementById("lightboxCaption");
   const closeLightboxBtn = document.getElementById("closeLightboxBtn");
+  const modal = document.getElementById("projectModal");
+  const modalCategory = document.getElementById("modalCategory");
+  const modalTitle = document.getElementById("modalTitle");
+  const modalSubtitle = document.getElementById("modalSubtitle");
+  const modalBody = document.getElementById("modalBody");
+  const closeModalBtn = document.getElementById("closeModalBtn");
 
-  function openLightbox(src, caption) {
+  let lastModalOpener = null;
+  let lastLightboxOpener = null;
+
+  function openLightbox(src, caption, opener) {
+    lastLightboxOpener = opener || document.activeElement;
     lightboxImg.src = src;
+    lightboxImg.alt = caption || "Full resolution project screenshot";
     lightboxCaption.textContent = caption || "";
     lightboxModal.classList.add("open");
     lightboxModal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
+    closeLightboxBtn.focus();
   }
 
   function closeLightbox() {
+    if (!lightboxModal.classList.contains("open")) return;
     lightboxModal.classList.remove("open");
     lightboxModal.setAttribute("aria-hidden", "true");
     if (!modal.classList.contains("open")) {
       document.body.style.overflow = "";
+    }
+    if (lastLightboxOpener && typeof lastLightboxOpener.focus === "function") {
+      lastLightboxOpener.focus();
+      lastLightboxOpener = null;
     }
   }
 
@@ -464,8 +493,10 @@ function initSite() {
       wrap.querySelectorAll(".c-tab").forEach((t) => t.classList.remove("active"));
       tab.classList.add("active");
       const img = wrap.querySelector(".gallery-img");
+      const label = tab.getAttribute("data-gallery-label");
       img.src = tab.getAttribute("data-gallery-src");
-      img.setAttribute("data-zoom-img", tab.getAttribute("data-gallery-label"));
+      img.alt = label;
+      img.setAttribute("data-zoom-img", label);
       return;
     }
 
@@ -473,13 +504,13 @@ function initSite() {
     if (zoomBtn) {
       const wrap = zoomBtn.closest(".gallery-wrap");
       const img = wrap.querySelector(".gallery-img");
-      openLightbox(img.src, img.getAttribute("data-zoom-img"));
+      openLightbox(img.src, img.getAttribute("data-zoom-img"), zoomBtn);
       return;
     }
 
     const imgEl = e.target.closest("[data-zoom-img]");
     if (imgEl) {
-      openLightbox(imgEl.src, imgEl.getAttribute("data-zoom-img"));
+      openLightbox(imgEl.src, imgEl.getAttribute("data-zoom-img"), imgEl);
     }
   });
 
@@ -488,30 +519,13 @@ function initSite() {
     if (e.target === lightboxModal) closeLightbox();
   });
 
-  const filterBar = document.getElementById("workFilterBar");
-  filterBar.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-filter]");
-    if (!btn) return;
-    filterBar.querySelectorAll(".filter-chip").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    const f = btn.getAttribute("data-filter");
-    workGrid.querySelectorAll(".project-card").forEach((card) => {
-      card.style.display = f === "all" || card.getAttribute("data-category") === f ? "flex" : "none";
-    });
-  });
-
-  // Executive Case Study Modal
+  // Case Study Modal
   const allProjects = [...WORK_PROJECTS, ...PERSONAL_PROJECTS];
-  const modal = document.getElementById("projectModal");
-  const modalCategory = document.getElementById("modalCategory");
-  const modalTitle = document.getElementById("modalTitle");
-  const modalSubtitle = document.getElementById("modalSubtitle");
-  const modalBody = document.getElementById("modalBody");
-  const closeModalBtn = document.getElementById("closeModalBtn");
 
-  function openModal(id) {
+  function openModal(id, opener) {
     const p = allProjects.find((x) => x.id === id);
     if (!p) return;
+    lastModalOpener = opener || document.activeElement;
     const hasMedia = p.gallery && p.gallery.length > 0;
     const dialog = modal.querySelector(".modal-dialog");
     dialog.classList.toggle("modal-has-media", Boolean(hasMedia));
@@ -529,7 +543,7 @@ function initSite() {
       .map((s, idx) => `<div class="step-row"><span class="step-num">0${idx + 1}</span><span>${s}</span></div>`)
       .join("");
 
-    const repoLinks = (p.links || [])
+    const modalRepoControls = (p.links || [])
       .map(
         (l) => `
         <a href="${l.url}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
@@ -563,29 +577,33 @@ function initSite() {
           <div class="modal-col">
             ${visualHtml}
             <div class="modal-kpi-row">${kpiHtml}</div>
-            ${repoLinks ? `<div class="card-actions" style="padding-top:0">${repoLinks}</div>` : ""}
+            ${modalRepoControls ? `<div class="card-actions" style="padding-top:0">${modalRepoControls}</div>` : ""}
           </div>
           <div class="modal-col">
+            <div class="modal-box">
+              <h4>My Role</h4>
+              <p>${p.role}</p>
+            </div>
             <div class="modal-two-col">
               <div class="modal-problem">
-                <h4>Scope &amp; Operational Bottleneck</h4>
+                <h4>Problem &amp; Context</h4>
                 <p>${p.problem}</p>
               </div>
               <div class="modal-outcome">
-                <h4>Engineering Impact</h4>
+                <h4>Outcome</h4>
                 <p>${p.businessImpact}</p>
               </div>
             </div>
             <div class="modal-box">
-              <h4>System Architecture &amp; Execution</h4>
+              <h4>What Was Built</h4>
               <div class="step-list">${stepsHtml}</div>
             </div>
             <div class="modal-box">
-              <h4>Operators &amp; Production Adoption</h4>
+              <h4>Users</h4>
               <p><strong>End Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
             </div>
             <div class="modal-box">
-              <h4>Verified Tech Stack</h4>
+              <h4>Tech Stack</h4>
               <div class="stack-row" style="margin-top:6px">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
             </div>
           </div>
@@ -597,29 +615,33 @@ function initSite() {
           <div class="modal-col">
             ${buildArchitectureFlow(p)}
             <div class="modal-kpi-row">${kpiHtml}</div>
+            <div class="modal-box">
+              <h4>My Role</h4>
+              <p>${p.role}</p>
+            </div>
             <div class="modal-problem">
-              <h4>Scope &amp; Operational Bottleneck</h4>
+              <h4>Problem &amp; Context</h4>
               <p>${p.problem}</p>
             </div>
             <div class="modal-outcome">
-              <h4>Engineering Impact</h4>
+              <h4>Outcome</h4>
               <p>${p.businessImpact}</p>
             </div>
           </div>
           <div class="modal-col">
             <div class="modal-box">
-              <h4>System Architecture &amp; Execution</h4>
+              <h4>What Was Built</h4>
               <div class="step-list">${stepsHtml}</div>
             </div>
             <div class="modal-box">
-              <h4>Operators &amp; Production Adoption</h4>
+              <h4>Users</h4>
               <p><strong>End Users:</strong> ${p.realUsers}<br/>${p.humanImpact}</p>
             </div>
             <div class="modal-box">
-              <h4>Verified Tech Stack</h4>
+              <h4>Tech Stack</h4>
               <div class="stack-row" style="margin-top:6px">${p.stack.map((s) => `<span class="stack-pill">${getTechIcon(s)}<span>${s}</span></span>`).join("")}</div>
             </div>
-            ${repoLinks ? `<div class="card-actions" style="padding-top:0">${repoLinks}</div>` : ""}
+            ${modalRepoControls ? `<div class="card-actions" style="padding-top:0">${modalRepoControls}</div>` : ""}
           </div>
         </div>
       `;
@@ -628,28 +650,42 @@ function initSite() {
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
+    closeModalBtn.focus();
   }
 
   function closeModal() {
+    if (!modal.classList.contains("open")) return;
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
     if (!lightboxModal.classList.contains("open")) {
       document.body.style.overflow = "";
     }
+    if (lastModalOpener && typeof lastModalOpener.focus === "function") {
+      lastModalOpener.focus();
+      lastModalOpener = null;
+    }
   }
 
   document.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-open-modal]");
-    if (btn) openModal(btn.getAttribute("data-open-modal"));
+    if (btn) openModal(btn.getAttribute("data-open-modal"), btn);
     if (e.target === modal) closeModal();
   });
   closeModalBtn.addEventListener("click", closeModal);
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
-      closeModal();
-      closeLightbox();
+      if (lightboxModal.classList.contains("open")) {
+        closeLightbox();
+      } else {
+        closeModal();
+      }
     }
   });
+
+  // Pause SVG animateMotion elements when reduced motion is requested
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll(".svg-motion-dot").forEach((dot) => dot.remove());
+  }
 
   // Scroll Reveal
   const io = new IntersectionObserver(
@@ -668,8 +704,16 @@ function initSite() {
   // Mobile Menu
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const navLinks = document.getElementById("navLinks");
-  mobileMenuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
-  navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => navLinks.classList.remove("open")));
+  mobileMenuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+  });
+  navLinks.querySelectorAll("a").forEach((a) =>
+    a.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      mobileMenuBtn.setAttribute("aria-expanded", "false");
+    })
+  );
 
   function wireCopy(btnId) {
     const el = document.getElementById(btnId);
@@ -688,36 +732,6 @@ function initSite() {
   }
   wireCopy("copyEmailTop");
   wireCopy("copyEmailBtn");
-
-  // Simultaneously open PDF in a new tab AND trigger automatic save-to-device download
-  document.querySelectorAll("[data-download-pdf]").forEach((link) => {
-    link.addEventListener("click", async (e) => {
-      e.preventDefault();
-      const url = link.getAttribute("href");
-      const filename = link.getAttribute("data-download-pdf") || "document.pdf";
-      window.open(url, "_blank", "noopener");
-      try {
-        const res = await fetch(url);
-        if (!res.ok) throw new Error("Download fetch failed");
-        const blob = await res.blob();
-        const blobUrl = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = blobUrl;
-        a.download = filename;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        setTimeout(() => URL.revokeObjectURL(blobUrl), 2500);
-      } catch {
-        const fallback = document.createElement("a");
-        fallback.href = url;
-        fallback.download = filename;
-        document.body.appendChild(fallback);
-        fallback.click();
-        fallback.remove();
-      }
-    });
-  });
 
   document.getElementById("yearNow").textContent = new Date().getFullYear();
 }
